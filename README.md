@@ -1,46 +1,88 @@
-# DifficultySync · 共享 AI 加成
+# DifficultySync · Share AI Bonuses
 
-[简体中文说明](README.zh-CN.md) · [Subscribe on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3855665314) · [Download v0.1.1](https://github.com/civs6-mods/DifficultySync/releases/tag/v0.1.1-preview)
+**English** · [简体中文](README.zh-CN.md) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3855665314&l=english) · [Download 0.1.1](https://github.com/civs6-mods/DifficultySync/releases/download/v0.1.1-preview/DifficultySync-0.1.1.zip) · [Issues](https://github.com/civs6-mods/DifficultySync/issues)
 
-Give your civilization the same extra Settlers and Builders as the AI while keeping the combat challenge. Or choose any combination of the supported difficulty bonuses. The AI keeps its bonuses.
+**Choose which AI difficulty bonuses your civilization gets in Civilization VI.** Want the extra Settlers and Builders on Deity while keeping the AI’s combat advantage? Check just those two boxes. The AI keeps all its bonuses.
 
-**Civilization VI · Gathering Storm · New single-player games · Prince or higher**
+- **Starting units only** gives you the extra units the AI receives at your chosen difficulty.
+- **Custom** lets you pick whole groups or individual bonuses. Share Production alone, or earn extra combat XP while leaving combat strength unchanged.
+- **All bonuses** shares every supported bonus available in this game and removes the corresponding penalties for human players.
 
-The setup screen, tooltips and mod details follow the game language. Supported languages are English, Simplified and Traditional Chinese, Japanese, Korean, French, German, Italian, Spanish, Brazilian Portuguese, Russian and Polish. The [Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3855665314) also offers Latin American Spanish.
+**0.1.1 · Single-player preview · Windows Steam · Gathering Storm**. Start a new game on Prince or higher. Supports all 12 game languages and works with [Harmony in Diversity](https://steamcommunity.com/sharedfiles/filedetails/?id=2465378070).
 
-## Getting started
+> Enjoy choosing your own difficulty bonuses? Give DifficultySync a **⭐ Star** at the top right of this page to support the project. Thank you!
 
-1. [Subscribe on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3855665314) or install manually. For manual installation, extract the release ZIP. Place the `DifficultySync` folder containing `DifficultySync.modinfo` in `Documents/My Games/Sid Meier's Civilization VI/Mods`. Enable the mod in Additional Content. Use only one installation.
-2. Go to **Create Game → Advanced Setup**, select Gathering Storm and choose the difficulty first.
-3. Find **Share AI Bonuses** between **Options** and **Game Modes**. Choose a preset under **Preset**.
+## See it in game
 
-| Preset | Effect |
-| --- | --- |
-| Off | Default. Keep the current rules. |
-| Starting units only | Share extra starting units. Available from King. |
-| All bonuses | Share all supported bonuses and remove the matching penalties for human players. |
-| Custom | Set each group to None, Entire group or Pick individually. |
+Open **Create Game → Advanced Setup**. Find **Share AI Bonuses** between **Options** and **Game Modes** on the right. Sharing is off by default. Choose your difficulty first.
 
-For the Settlers and Builders example, choose **Custom**, switch **Starting units** to **Pick individually**, and check **Settlers** and **Builders**. Leave the other groups off. Changing presets clears hidden selections.
+![The Custom panel in Chinese. The two checked boxes at the top select Settlers and Builders. Near the bottom, combat XP is checked and combat strength is unchecked.](workshop/gallery/02-create-game.png)
 
-![A three-step guide to sharing just Settlers and Builders](workshop/gallery/01-setup.jpeg)
+This example uses Deity with Harmony in Diversity. The two checks at the top add Settlers and Builders. The third check grants **+50% combat XP**, helping units level up faster. **+4 combat strength** remains unchecked, so the AI keeps that advantage.
 
-## How the rules work
+**Want just the Settlers and Builders?**
 
-| Group | Choices |
+1. Set **Preset** to **Custom**.
+2. Under **Starting units**, choose **Pick individually** and check **Settlers** and **Builders**.
+3. Set **Combat** and the other groups to **None** to keep the original combat and yield rules.
+
+[Three-step guide in Chinese](workshop/gallery/01-setup.jpeg) · [0.1.1 release notes](https://github.com/civs6-mods/DifficultySync/releases/tag/v0.1.1-preview) · [All releases](https://github.com/civs6-mods/DifficultySync/releases)
+
+## Installation & use
+
+**Steam Workshop** — [Subscribe on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3855665314&l=english), wait for the download, then enable **Share AI Bonuses** in **Additional Content → Mods**. Create a new single-player game.
+
+**Manual installation**
+
+1. Close the game and download [DifficultySync-0.1.1.zip](https://github.com/civs6-mods/DifficultySync/releases/download/v0.1.1-preview/DifficultySync-0.1.1.zip).
+2. Extract the `DifficultySync` folder into `Documents/My Games/Sid Meier's Civilization VI/Mods`. Check that you have `Mods/DifficultySync/DifficultySync.modinfo`.
+3. Enable the mod under **Additional Content → Mods**, choose Gathering Storm and Prince or higher, and open Advanced Setup.
+
+Use one installation method. When updating manually, replace your old local copy. Playing the mod does not require Python.
+
+## What you can share
+
+**Starting units only** is available from King. In **Custom**, each group can be set to **None**, **Entire group** or **Pick individually**. Hover over a group option to preview the values. Switching presets clears selections that become hidden.
+
+| Group | Individual options |
 | --- | --- |
 | Starting units | Settlers, Builders, military units |
 | City yields | Production, Gold, Science, Culture, Faith |
-| Combat | Strength, experience |
-| Penalty relief | Camp clearing rewards, martial law in occupied cities |
+| Combat | Combat strength, combat XP |
+| Penalty relief | Full rewards for clearing barbarian camps, removal of the difficulty penalty for martial law in occupied cities |
 
-With Settler sharing enabled on an Ancient Era Deity start, Gathering Storm gives each side one initial Settler and two more as cities are founded. The supported Harmony in Diversity rules give one extra, for a total of two per side.
+With Harmony in Diversity, the available options also include Scouts, city upkeep, Housing, Amenities, Great Person points, strategic resources, early embarkation for Settlers and Builders, and automatic theming. The selection depends on difficulty. City yields follow the mod’s era scaling.
 
-**Harmony in Diversity is optional.** It adds options for Scouts, upkeep, Housing, Amenities, Great Person points, strategic resources, early embarkation and automatic theming. Availability depends on difficulty. Setup values are estimates. The active game data determines the actual bonuses, including era scaling.
+### Why do I get two Settlers on Deity instead of three?
 
-No map pack is required. The mod uses the built-in setup controls and leaves the original Advanced Setup files intact. Full setup screen replacements may affect the layout. Disable other mods that force extra starting units. City-states, barbarians and the separate AI military duplication mode are outside the scope of this preview. Multiplayer and hotseat are disabled.
+With **Settlers** enabled on an **Ancient Era Deity** start, the number after the plus sign counts extra units. Each side receives the following.
 
-## Build and test
+| Rules | Initial Settler | As cities are founded | Total per side |
+| --- | --- | --- | --- |
+| Standard Gathering Storm | 1 | +2 | **3** |
+| Supported Harmony in Diversity rules | 1 | +1 | **2** |
+
+Seeing a single Settler at the start is normal. The active rules determine the timing and number of extra units.
+
+## Compatibility
+
+| Environment | What to expect |
+| --- | --- |
+| Maps and UI | No map pack or YnAMP dependency. DifficultySync uses built-in controls. Mods that replace the entire setup screen may affect the layout. |
+| Other starting unit mods | Disable mods that force extra units onto human players. Otherwise you may receive units even when their boxes are clear. |
+| Other rules | City-states, barbarians, civilization abilities and the separate AI military duplication mode remain unchanged. |
+| Multiplayer and saves | Multiplayer and hotseat are disabled. Choose bonuses in a new single-player game. Migration of existing saves is untested. |
+
+**0.1.1** localizes mod details, the section heading, options and tooltips in English, Simplified Chinese, Traditional Chinese, Japanese, Korean, German, French, Italian, Spanish, Brazilian Portuguese, Russian and Polish. The Workshop also has a Latin American Spanish page.
+
+## Development & feedback
+
+[Report an issue](https://github.com/civs6-mods/DifficultySync/issues) with your difficulty, starting era, setup screenshot, active mods and steps to reproduce. For Settler counts, include how many cities you’ve founded.
+
+[Game files](src/DifficultySync) · [Translations](locales) · [Workshop text and images](workshop) · [Build script](build.py) · [Offline tests](test.py)
+
+<details>
+<summary>Building and testing</summary>
 
 Run from the repository root using Python 3.12. Point the test at the game directory containing `Base/Assets`.
 
@@ -49,8 +91,10 @@ python build.py
 python test.py "path/to/Sid Meier's Civilization VI"
 ```
 
-The build writes setup data, localization, the mod manifest and a ZIP in `dist/`. Edit the language files in [locales](locales) and rebuild to regenerate the setup and mod text. The tests check the package, 210 labels and tooltips in all 12 game languages, five difficulty levels with and without the optional setup flag, and 29 gameplay selection cases using the game's schemas and XML in memory.
+After editing `locales/`, rebuild to regenerate the setup parameters, localized text, manifest and ZIP in `dist/`. The tests use local game schemas and XML in memory. They cover 210 strings in each of 12 languages, five difficulty levels with and without the Harmony in Diversity setup flag, and 29 gameplay selection cases.
 
-The setup section and selected game database changes were also checked locally with Harmony in Diversity and YnAMP. The translations were checked offline. Screen layout in every language, all era transitions and all mod combinations have not been verified in the game.
+The setup section, difficulty changes, checkboxes and selected new-game database rules were also checked in a game with Harmony in Diversity and YnAMP. The layout in every language, all era transitions and all mod combinations still need in-game testing.
 
-[Report an issue](https://github.com/civs6-mods/DifficultySync/issues) with your ruleset, difficulty, starting era, selected options and active gameplay mods.
+</details>
+
+Translation fixes, playtest results and pull requests are welcome. Original code is available under the [MIT License](LICENSE). Game imagery and assets belong to their respective owners. This independent community project is unaffiliated with Firaxis or 2K.
