@@ -16,7 +16,11 @@ local function buildSection()
     assert(anchor, "Missing primary section")
     section.context = ContextPtr:LoadNewContext("DSyncSection", Controls.AdvancedOptionsWindow, "DSyncSection", true)
     section.context:BuildInstanceForControl("DSyncTitle", section, parent)
-    section.SectionName:SetText("共享 AI 加成")
+    local name = Locale.Lookup("LOC_DSYNC_SECTION_NAME")
+    if not name or name == "" or name == "LOC_DSYNC_SECTION_NAME" then
+        name = Locale.GetCurrentLanguage() == "zh_Hans_CN" and "共享 AI 加成" or "DifficultySync"
+    end
+    section.SectionName:SetText(name)
     section.Title:ReprocessAnchoring()
     section.context:BuildInstanceForControl("DSyncOptions", section, parent)
     order[tostring(section.Title)] = anchor + 0.25

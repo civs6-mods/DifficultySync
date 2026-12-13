@@ -1,8 +1,12 @@
 # 共享 AI 加成
 
-[English](README.md) · [Steam 创意工坊订阅](https://steamcommunity.com/sharedfiles/filedetails/?id=3855665314) · [下载 0.1.0 预览版](https://github.com/civs6-mods/DifficultySync/releases/tag/v0.1.0-preview)
+[English](README.md) · [Steam 创意工坊订阅](https://steamcommunity.com/sharedfiles/filedetails/?id=3855665314) · [下载 0.1.1 预览版](https://github.com/civs6-mods/DifficultySync/releases/tag/v0.1.1-preview)
 
 在《文明 VI》单人创建游戏的高级设置里，找到「选项」下方、「游戏模式」上方的 **共享 AI 加成**。使用《风云变幻》规则，难度选王子或以上。低难度不显示这个栏目。
+
+## 语言支持
+
+从 0.1.1 起，模组名称、介绍、独立栏目、选项和悬停提示跟随游戏语言。支持简体中文、繁体中文、英语、日语、韩语、德语、法语、意大利语、西班牙语、巴西葡萄牙语、俄语和波兰语。创意工坊另有拉美西班牙语页面。
 
 ## 怎么选
 
@@ -41,6 +45,8 @@
 不依赖地图包，不覆盖原版的 AdvancedSetup.lua 或 XML。独立栏目使用原生设置控件。完全替换创建游戏界面的其他 MOD 可能影响布局。预览数字按标准规则及已适配的《和而不同》版本提供，实际奖励以加载后的数据为准。单人新局使用，未启用多人和热座，未验证旧档迁移。
 
 ## 构建与检查
+
+翻译维护在 [locales](locales) 目录。测试会检查 12 种游戏语言各 210 条文案、数值和图标标记。各语言的实机排版尚未逐一验证。
 
 从本目录运行 `python build.py` 生成参数、本地化、清单和 dist 压缩包。运行 `python test.py "游戏安装目录"`，目录应包含 Base/Assets。测试在内存中加载本机的表结构和相关 XML 条目，不写入游戏文件。
 

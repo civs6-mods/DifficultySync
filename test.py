@@ -2,17 +2,45 @@
 from pathlib import Path
 import sqlite3
 import sys
+import re
+from collections import Counter
 import xml.etree.ElementTree as ET
 import zipfile
-from build import MOD, ROOT, GROUPS, LEVELS, ITEMS, PREFIX, catalogue
+from build import LANGUAGES, VERSION, MOD, ROOT, GROUPS, LEVELS, ITEMS, PREFIX, catalogue
 
 base = Path(sys.argv[1]) / 'Base' / 'Assets'
 manifest = ET.parse(MOD/'DifficultySync.modinfo')
 tags = {r.get('Tag') for r in ET.parse(MOD/'Text.xml').findall('.//Row') if r.get('Language') == 'zh_Hans_CN'}
-with zipfile.ZipFile(ROOT/'dist/DifficultySync-0.1.0.zip') as archive:
+with zipfile.ZipFile(ROOT/'dist'/f'DifficultySync-{VERSION}.zip') as archive:
     for f in manifest.findall('Files/File'):
         assert archive.read('DifficultySync/'+f.text) == (MOD/f.text).read_bytes()
     assert len(archive.namelist()) == 1 + len(manifest.findall('Files/File'))
+
+def translations():
+    source = (base/'Text/LocalizationDatabase_Data.sql').read_text(encoding='utf-8-sig')
+    langs = set(re.findall(r"""INSERT INTO "Languages" VALUES\('([^']+)'""", source))
+    assert set(LANGUAGES) == langs
+    tables = {lang: {} for lang in langs}
+    for r in ET.parse(MOD/'Text.xml').findall('.//Row'):
+        lang, tag, value = r.get('Language'), r.get('Tag'), r.findtext('Text')
+        assert tag not in tables[lang] and value and value.strip()
+        assert not re.search(r'[{}]|LOC_DSYNC_', value), (lang, tag)
+        if not lang.startswith(('zh_', 'ja_')):
+            assert not re.search(r'[一-鿿]', value), (lang, tag)
+        tables[lang][tag] = value
+    for field, key in [('Name','title'),('Description','description')]:
+        ref = manifest.findtext('Properties/'+field)
+        text = manifest.find(f"LocalizedText/Text[@id='{ref}']")
+        assert {x.tag: x.text for x in text} == {l: t[key] for l,t in LANGUAGES.items()}
+    def markers(s):
+        return Counter(re.findall(r'\[.*?\]|[+-]?[0-9]+%?', s))
+    for lang, table in tables.items():
+        assert set(table) == tags
+        assert table['LOC_DSYNC_SECTION_NAME'] == LANGUAGES[lang]['title']
+        for tag, text in table.items():
+            assert markers(text) == markers(tables['zh_Hans_CN'][tag]), (lang,tag,text)
+    print('Localization OK',len(langs),'languages,',len(tags),'labels and tips each')
+
 
 def db():
     conn = sqlite3.connect(':memory:')
@@ -103,6 +131,7 @@ def gameplay():
         assert bool(d.execute("SELECT * FROM TraitModifiers WHERE ModifierId='BARBARIAN_CAMP_GOLD_SCALING'").fetchone())==('CAMPS' not in expected)
     print('Gameplay selection and base data OK',len(tests),'cases')
 
+translations()
 frontend(False)
 frontend(True)
 gameplay()

@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='utf-8'?>
-<Mod id="cb7a42be-bf5c-445b-85f6-b3f234625f0e" version="1">
+<Mod id="cb7a42be-bf5c-445b-85f6-b3f234625f0e" version="2">
   <Properties>
-    <Name>共享 AI 加成</Name>
+    <Name>LOC_DSYNC_MOD_NAME</Name>
     <Authors>xuanda0201</Authors>
-    <Description>在创建游戏的高级设置中，让玩家按需获得 AI 加成。适用于风云变幻单人新局，王子及以上。</Description>
+    <Description>LOC_DSYNC_MOD_DESCRIPTION</Description>
     <CompatibleVersions>2.0</CompatibleVersions>
     <AffectsSavedGames>1</AffectsSavedGames>
     <SupportsSinglePlayer>1</SupportsSinglePlayer>
@@ -13,6 +13,36 @@
   <Dependencies>
     <Mod id="4873eb62-8ccc-4574-b784-dda455e74e68" title="Gathering Storm" />
   </Dependencies>
+  <LocalizedText>
+    <Text id="LOC_DSYNC_MOD_NAME">
+      <de_DE>KI-Boni teilen</de_DE>
+      <en_US>Share AI Bonuses</en_US>
+      <es_ES>Bonificaciones de la IA</es_ES>
+      <fr_FR>Partager les bonus de l’IA</fr_FR>
+      <it_IT>Condividi i bonus dell’IA</it_IT>
+      <ja_JP>AIボーナスの共有</ja_JP>
+      <ko_KR>AI 보너스 공유</ko_KR>
+      <pl_PL>Premie SI dla gracza</pl_PL>
+      <pt_BR>Compartilhar bônus da IA</pt_BR>
+      <ru_RU>Бонусы ИИ для игрока</ru_RU>
+      <zh_Hans_CN>共享 AI 加成</zh_Hans_CN>
+      <zh_Hant_HK>共享 AI 加成</zh_Hant_HK>
+    </Text>
+    <Text id="LOC_DSYNC_MOD_DESCRIPTION">
+      <de_DE>Wähle die KI-Boni in den erweiterten Einstellungen. Für neue Einzelspielerpartien mit Gathering Storm ab Prinz.</de_DE>
+      <en_US>Choose which AI difficulty bonuses to share in Advanced Setup. New Gathering Storm single-player games on Prince or higher.</en_US>
+      <es_ES>Elige las bonificaciones de la IA en la configuración avanzada. Partidas nuevas de un jugador con Gathering Storm en Príncipe o superior.</es_ES>
+      <fr_FR>Choisissez les bonus de difficulté de l’IA dans la configuration avancée. Nouvelle partie solo avec Gathering Storm, niveau Prince ou supérieur.</fr_FR>
+      <it_IT>Scegli i bonus dell’IA nelle impostazioni avanzate. Nuove partite in singolo con Gathering Storm a difficoltà Principe o superiore.</it_IT>
+      <ja_JP>高度な設定でAIの難易度ボーナスを選択できます。「嵐の訪れ」のシングルプレイ新規ゲーム、難易度「王子」以上に対応。</ja_JP>
+      <ko_KR>고급 설정에서 AI 난이도 보너스를 선택하세요. 몰려드는 폭풍 규칙을 사용하는 왕자 이상 난이도의 새 싱글 플레이어 게임에 적용됩니다.</ko_KR>
+      <pl_PL>Wybierz premie SI w ustawieniach zaawansowanych. Nowa gra jednoosobowa w Gathering Storm na poziomie Książę lub wyższym.</pl_PL>
+      <pt_BR>Escolha os bônus de dificuldade da IA na configuração avançada. Novas partidas solo com Gathering Storm em Príncipe ou superior.</pt_BR>
+      <ru_RU>Выберите бонусы ИИ в расширенных настройках. Для новых одиночных игр Gathering Storm на уровне «Князь» и выше.</ru_RU>
+      <zh_Hans_CN>在创建游戏的高级设置中，让玩家按需获得 AI 加成。适用于风云变幻单人新局，王子及以上。</zh_Hans_CN>
+      <zh_Hant_HK>在進階設定中選擇要取得的 AI 難度加成。適用於《風雲際會》單人新局，王子或以上難度。</zh_Hant_HK>
+    </Text>
+  </LocalizedText>
   <ActionCriteria>
     <Criteria id="DSYNC_INIT">
       <RuleSetInUse>RULESET_EXPANSION_2</RuleSetInUse>
