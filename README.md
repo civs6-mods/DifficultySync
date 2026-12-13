@@ -1,6 +1,6 @@
 # DifficultySync · 共享 AI 加成
 
-[简体中文说明](README.zh-CN.md) · [Download v0.1.0](https://github.com/civs6-mods/DifficultySync/releases/tag/v0.1.0-preview)
+[简体中文说明](README.zh-CN.md) · [Subscribe on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3855665314) · [Download v0.1.0](https://github.com/civs6-mods/DifficultySync/releases/tag/v0.1.0-preview)
 
 Give your civilization the same extra Settlers and Builders as the AI while keeping the combat challenge. Or choose any combination of the supported difficulty bonuses. The AI keeps its bonuses.
 
@@ -10,7 +10,7 @@ The setup controls are in Simplified Chinese. This guide pairs the labels with t
 
 ## Getting started
 
-1. Extract the release ZIP. Place the `DifficultySync` folder containing `DifficultySync.modinfo` in `Documents/My Games/Sid Meier's Civilization VI/Mods`. Enable the mod in Additional Content. Use only one installation.
+1. [Subscribe on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3855665314) or install manually. For manual installation, extract the release ZIP. Place the `DifficultySync` folder containing `DifficultySync.modinfo` in `Documents/My Games/Sid Meier's Civilization VI/Mods`. Enable the mod in Additional Content. Use only one installation.
 2. Go to **Create Game → Advanced Setup**, select Gathering Storm and choose the difficulty first.
 3. Find **共享 AI 加成** between **Options** and **Game Modes**. Choose a preset under **同步方案**.
 

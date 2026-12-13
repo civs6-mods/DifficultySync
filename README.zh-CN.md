@@ -1,6 +1,6 @@
 # 共享 AI 加成
 
-[English](README.md) · [下载 0.1.0 预览版](https://github.com/civs6-mods/DifficultySync/releases/tag/v0.1.0-preview)
+[English](README.md) · [Steam 创意工坊订阅](https://steamcommunity.com/sharedfiles/filedetails/?id=3855665314) · [下载 0.1.0 预览版](https://github.com/civs6-mods/DifficultySync/releases/tag/v0.1.0-preview)
 
 在《文明 VI》单人创建游戏的高级设置里，找到「选项」下方、「游戏模式」上方的 **共享 AI 加成**。使用《风云变幻》规则，难度选王子或以上。低难度不显示这个栏目。
 
@@ -36,7 +36,7 @@
 
 ## 安装与兼容性
 
-解压安装包，将包含 DifficultySync.modinfo 的 DifficultySync 文件夹放入「文档 / My Games / Sid Meier's Civilization VI / Mods」。进入额外内容启用后新开一局。请只保留一份安装，并停用「玩家同步AI难度开局」等强制共享开局单位的模组，避免取消勾选后仍获得单位。
+可以在 [Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3855665314) 订阅。手动安装时，解压安装包，将包含 DifficultySync.modinfo 的 DifficultySync 文件夹放入「文档 / My Games / Sid Meier's Civilization VI / Mods」。进入额外内容启用后新开一局。请只保留一份安装，并停用「玩家同步AI难度开局」等强制共享开局单位的模组，避免取消勾选后仍获得单位。
 
 不依赖地图包，不覆盖原版的 AdvancedSetup.lua 或 XML。独立栏目使用原生设置控件。完全替换创建游戏界面的其他 MOD 可能影响布局。预览数字按标准规则及已适配的《和而不同》版本提供，实际奖励以加载后的数据为准。单人新局使用，未启用多人和热座，未验证旧档迁移。
 
