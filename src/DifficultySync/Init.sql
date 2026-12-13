@@ -1,0 +1,1 @@
+CREATE TABLE DS_Choices (Choice TEXT PRIMARY KEY);

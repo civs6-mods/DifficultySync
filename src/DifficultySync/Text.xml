@@ -1,0 +1,1265 @@
+<?xml version='1.0' encoding='utf-8'?>
+<GameData>
+  <LocalizedText>
+    <Row Tag="LOC_DSYNC_SECTION_NAME" Language="zh_Hans_CN">
+      <Text>共享 AI 加成</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_SECTION_NAME" Language="en_US">
+      <Text>共享 AI 加成</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_000" Language="zh_Hans_CN">
+      <Text>关闭</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_000" Language="en_US">
+      <Text>关闭</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_001" Language="zh_Hans_CN">
+      <Text>保持本局原有规则。AI 的难度待遇始终不变。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_001" Language="en_US">
+      <Text>保持本局原有规则。AI 的难度待遇始终不变。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_002" Language="zh_Hans_CN">
+      <Text>全部同步</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_002" Language="en_US">
+      <Text>全部同步</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_003" Language="zh_Hans_CN">
+      <Text>玩家获得下列各组全部适用的待遇。AI 保留原有加成。[NEWLINE]城市产出、战斗加成</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_003" Language="en_US">
+      <Text>玩家获得下列各组全部适用的待遇。AI 保留原有加成。[NEWLINE]城市产出、战斗加成</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_004" Language="zh_Hans_CN">
+      <Text>自定义</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_004" Language="en_US">
+      <Text>自定义</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_005" Language="zh_Hans_CN">
+      <Text>在下方按组同步，或选“逐项选择”只勾需要的项目。更换方案会清除收起的选择。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_005" Language="en_US">
+      <Text>在下方按组同步，或选“逐项选择”只勾需要的项目。更换方案会清除收起的选择。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_006" Language="zh_Hans_CN">
+      <Text>同步方案</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_006" Language="en_US">
+      <Text>同步方案</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_007" Language="zh_Hans_CN">
+      <Text>只为玩家补齐难度待遇。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_007" Language="en_US">
+      <Text>只为玩家补齐难度待遇。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_008" Language="zh_Hans_CN">
+      <Text>不同步</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_008" Language="en_US">
+      <Text>不同步</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_009" Language="zh_Hans_CN">
+      <Text>保留本组原有规则。[NEWLINE][ICON_PRODUCTION] 生产力  +20%[NEWLINE][ICON_GOLD] 金币  +20%[NEWLINE][ICON_SCIENCE] 科技值  +8%[NEWLINE][ICON_CULTURE] 文化值  +8%[NEWLINE][ICON_FAITH] 信仰值  +8%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_009" Language="en_US">
+      <Text>保留本组原有规则。[NEWLINE][ICON_PRODUCTION] 生产力  +20%[NEWLINE][ICON_GOLD] 金币  +20%[NEWLINE][ICON_SCIENCE] 科技值  +8%[NEWLINE][ICON_CULTURE] 文化值  +8%[NEWLINE][ICON_FAITH] 信仰值  +8%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_010" Language="zh_Hans_CN">
+      <Text>全组同步</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_010" Language="en_US">
+      <Text>全组同步</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_011" Language="zh_Hans_CN">
+      <Text>同步以下项目。[NEWLINE][ICON_PRODUCTION] 生产力  +20%[NEWLINE][ICON_GOLD] 金币  +20%[NEWLINE][ICON_SCIENCE] 科技值  +8%[NEWLINE][ICON_CULTURE] 文化值  +8%[NEWLINE][ICON_FAITH] 信仰值  +8%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_011" Language="en_US">
+      <Text>同步以下项目。[NEWLINE][ICON_PRODUCTION] 生产力  +20%[NEWLINE][ICON_GOLD] 金币  +20%[NEWLINE][ICON_SCIENCE] 科技值  +8%[NEWLINE][ICON_CULTURE] 文化值  +8%[NEWLINE][ICON_FAITH] 信仰值  +8%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_012" Language="zh_Hans_CN">
+      <Text>逐项选择</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_012" Language="en_US">
+      <Text>逐项选择</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_013" Language="zh_Hans_CN">
+      <Text>仅同步下方勾选的项目。换回其他选项时清空勾选。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_013" Language="en_US">
+      <Text>仅同步下方勾选的项目。换回其他选项时清空勾选。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_014" Language="zh_Hans_CN">
+      <Text>城市产出</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_014" Language="en_US">
+      <Text>城市产出</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_015" Language="zh_Hans_CN">
+      <Text>[ICON_PRODUCTION] 生产力  +20%[NEWLINE][ICON_GOLD] 金币  +20%[NEWLINE][ICON_SCIENCE] 科技值  +8%[NEWLINE][ICON_CULTURE] 文化值  +8%[NEWLINE][ICON_FAITH] 信仰值  +8%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_015" Language="en_US">
+      <Text>[ICON_PRODUCTION] 生产力  +20%[NEWLINE][ICON_GOLD] 金币  +20%[NEWLINE][ICON_SCIENCE] 科技值  +8%[NEWLINE][ICON_CULTURE] 文化值  +8%[NEWLINE][ICON_FAITH] 信仰值  +8%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_016" Language="zh_Hans_CN">
+      <Text>[ICON_PRODUCTION] 生产力  +20%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_016" Language="en_US">
+      <Text>[ICON_PRODUCTION] 生产力  +20%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_017" Language="zh_Hans_CN">
+      <Text>同步 AI 的城市生产力加成。对所有城市生效。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_017" Language="en_US">
+      <Text>同步 AI 的城市生产力加成。对所有城市生效。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_018" Language="zh_Hans_CN">
+      <Text>[ICON_GOLD] 金币  +20%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_018" Language="en_US">
+      <Text>[ICON_GOLD] 金币  +20%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_019" Language="zh_Hans_CN">
+      <Text>同步 AI 的城市金币加成。对所有城市生效。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_019" Language="en_US">
+      <Text>同步 AI 的城市金币加成。对所有城市生效。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_020" Language="zh_Hans_CN">
+      <Text>[ICON_SCIENCE] 科技值  +8%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_020" Language="en_US">
+      <Text>[ICON_SCIENCE] 科技值  +8%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_021" Language="zh_Hans_CN">
+      <Text>同步 AI 的城市科技值加成。对所有城市生效。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_021" Language="en_US">
+      <Text>同步 AI 的城市科技值加成。对所有城市生效。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_022" Language="zh_Hans_CN">
+      <Text>[ICON_CULTURE] 文化值  +8%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_022" Language="en_US">
+      <Text>[ICON_CULTURE] 文化值  +8%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_023" Language="zh_Hans_CN">
+      <Text>同步 AI 的城市文化值加成。对所有城市生效。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_023" Language="en_US">
+      <Text>同步 AI 的城市文化值加成。对所有城市生效。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_024" Language="zh_Hans_CN">
+      <Text>[ICON_FAITH] 信仰值  +8%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_024" Language="en_US">
+      <Text>[ICON_FAITH] 信仰值  +8%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_025" Language="zh_Hans_CN">
+      <Text>同步 AI 的城市信仰值加成。对所有城市生效。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_025" Language="en_US">
+      <Text>同步 AI 的城市信仰值加成。对所有城市生效。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_026" Language="zh_Hans_CN">
+      <Text>保留本组原有规则。[NEWLINE]战斗经验  +10%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_026" Language="en_US">
+      <Text>保留本组原有规则。[NEWLINE]战斗经验  +10%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_027" Language="zh_Hans_CN">
+      <Text>同步以下项目。[NEWLINE]战斗经验  +10%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_027" Language="en_US">
+      <Text>同步以下项目。[NEWLINE]战斗经验  +10%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_028" Language="zh_Hans_CN">
+      <Text>战斗加成</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_028" Language="en_US">
+      <Text>战斗加成</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_029" Language="zh_Hans_CN">
+      <Text>战斗经验  +10%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_029" Language="en_US">
+      <Text>战斗经验  +10%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_030" Language="zh_Hans_CN">
+      <Text>同步单位获得战斗经验的加成。单位初始等级不变。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_030" Language="en_US">
+      <Text>同步单位获得战斗经验的加成。单位初始等级不变。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_031" Language="zh_Hans_CN">
+      <Text>玩家获得下列各组全部适用的待遇。AI 保留原有加成。[NEWLINE]城市产出、战斗加成、和而不同</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_031" Language="en_US">
+      <Text>玩家获得下列各组全部适用的待遇。AI 保留原有加成。[NEWLINE]城市产出、战斗加成、和而不同</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_032" Language="zh_Hans_CN">
+      <Text>保留本组原有规则。[NEWLINE][ICON_PRODUCTION] 生产力  +12%，每时代 +5%[NEWLINE][ICON_GOLD] 金币  +5%，每时代 +2%[NEWLINE][ICON_SCIENCE] 科技值  +12%，每时代 +5%[NEWLINE][ICON_CULTURE] 文化值  +12%，每时代 +5%[NEWLINE][ICON_FAITH] 信仰值  +2%，每时代 +2%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_032" Language="en_US">
+      <Text>保留本组原有规则。[NEWLINE][ICON_PRODUCTION] 生产力  +12%，每时代 +5%[NEWLINE][ICON_GOLD] 金币  +5%，每时代 +2%[NEWLINE][ICON_SCIENCE] 科技值  +12%，每时代 +5%[NEWLINE][ICON_CULTURE] 文化值  +12%，每时代 +5%[NEWLINE][ICON_FAITH] 信仰值  +2%，每时代 +2%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_033" Language="zh_Hans_CN">
+      <Text>同步以下项目。[NEWLINE][ICON_PRODUCTION] 生产力  +12%，每时代 +5%[NEWLINE][ICON_GOLD] 金币  +5%，每时代 +2%[NEWLINE][ICON_SCIENCE] 科技值  +12%，每时代 +5%[NEWLINE][ICON_CULTURE] 文化值  +12%，每时代 +5%[NEWLINE][ICON_FAITH] 信仰值  +2%，每时代 +2%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_033" Language="en_US">
+      <Text>同步以下项目。[NEWLINE][ICON_PRODUCTION] 生产力  +12%，每时代 +5%[NEWLINE][ICON_GOLD] 金币  +5%，每时代 +2%[NEWLINE][ICON_SCIENCE] 科技值  +12%，每时代 +5%[NEWLINE][ICON_CULTURE] 文化值  +12%，每时代 +5%[NEWLINE][ICON_FAITH] 信仰值  +2%，每时代 +2%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_034" Language="zh_Hans_CN">
+      <Text>[ICON_PRODUCTION] 生产力  +12%，每时代 +5%[NEWLINE][ICON_GOLD] 金币  +5%，每时代 +2%[NEWLINE][ICON_SCIENCE] 科技值  +12%，每时代 +5%[NEWLINE][ICON_CULTURE] 文化值  +12%，每时代 +5%[NEWLINE][ICON_FAITH] 信仰值  +2%，每时代 +2%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_034" Language="en_US">
+      <Text>[ICON_PRODUCTION] 生产力  +12%，每时代 +5%[NEWLINE][ICON_GOLD] 金币  +5%，每时代 +2%[NEWLINE][ICON_SCIENCE] 科技值  +12%，每时代 +5%[NEWLINE][ICON_CULTURE] 文化值  +12%，每时代 +5%[NEWLINE][ICON_FAITH] 信仰值  +2%，每时代 +2%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_035" Language="zh_Hans_CN">
+      <Text>[ICON_PRODUCTION] 生产力  +12%，每时代 +5%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_035" Language="en_US">
+      <Text>[ICON_PRODUCTION] 生产力  +12%，每时代 +5%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_036" Language="zh_Hans_CN">
+      <Text>同步 AI 的城市生产力加成。前项为远古加成，后项随文明进入新时代叠加。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_036" Language="en_US">
+      <Text>同步 AI 的城市生产力加成。前项为远古加成，后项随文明进入新时代叠加。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_037" Language="zh_Hans_CN">
+      <Text>[ICON_GOLD] 金币  +5%，每时代 +2%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_037" Language="en_US">
+      <Text>[ICON_GOLD] 金币  +5%，每时代 +2%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_038" Language="zh_Hans_CN">
+      <Text>同步 AI 的城市金币加成。前项为远古加成，后项随文明进入新时代叠加。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_038" Language="en_US">
+      <Text>同步 AI 的城市金币加成。前项为远古加成，后项随文明进入新时代叠加。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_039" Language="zh_Hans_CN">
+      <Text>[ICON_SCIENCE] 科技值  +12%，每时代 +5%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_039" Language="en_US">
+      <Text>[ICON_SCIENCE] 科技值  +12%，每时代 +5%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_040" Language="zh_Hans_CN">
+      <Text>同步 AI 的城市科技值加成。前项为远古加成，后项随文明进入新时代叠加。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_040" Language="en_US">
+      <Text>同步 AI 的城市科技值加成。前项为远古加成，后项随文明进入新时代叠加。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_041" Language="zh_Hans_CN">
+      <Text>[ICON_CULTURE] 文化值  +12%，每时代 +5%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_041" Language="en_US">
+      <Text>[ICON_CULTURE] 文化值  +12%，每时代 +5%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_042" Language="zh_Hans_CN">
+      <Text>同步 AI 的城市文化值加成。前项为远古加成，后项随文明进入新时代叠加。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_042" Language="en_US">
+      <Text>同步 AI 的城市文化值加成。前项为远古加成，后项随文明进入新时代叠加。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_043" Language="zh_Hans_CN">
+      <Text>[ICON_FAITH] 信仰值  +2%，每时代 +2%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_043" Language="en_US">
+      <Text>[ICON_FAITH] 信仰值  +2%，每时代 +2%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_044" Language="zh_Hans_CN">
+      <Text>同步 AI 的城市信仰值加成。前项为远古加成，后项随文明进入新时代叠加。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_044" Language="en_US">
+      <Text>同步 AI 的城市信仰值加成。前项为远古加成，后项随文明进入新时代叠加。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_045" Language="zh_Hans_CN">
+      <Text>保留本组原有规则。[NEWLINE]区域与建筑  额外伟人点</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_045" Language="en_US">
+      <Text>保留本组原有规则。[NEWLINE]区域与建筑  额外伟人点</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_046" Language="zh_Hans_CN">
+      <Text>同步以下项目。[NEWLINE]区域与建筑  额外伟人点</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_046" Language="en_US">
+      <Text>同步以下项目。[NEWLINE]区域与建筑  额外伟人点</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_047" Language="zh_Hans_CN">
+      <Text>和而不同</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_047" Language="en_US">
+      <Text>和而不同</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_048" Language="zh_Hans_CN">
+      <Text>区域与建筑  额外伟人点</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_048" Language="en_US">
+      <Text>区域与建筑  额外伟人点</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_049" Language="zh_Hans_CN">
+      <Text>共享和而不同指定区域与建筑的伟人点加成，保留原有例外。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_049" Language="en_US">
+      <Text>共享和而不同指定区域与建筑的伟人点加成，保留原有例外。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_050" Language="zh_Hans_CN">
+      <Text>只同步开局</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_050" Language="en_US">
+      <Text>只同步开局</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_051" Language="zh_Hans_CN">
+      <Text>玩家获得与 AI 相同的额外开局单位。产出、战斗和其他规则保持原样。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_051" Language="en_US">
+      <Text>玩家获得与 AI 相同的额外开局单位。产出、战斗和其他规则保持原样。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_052" Language="zh_Hans_CN">
+      <Text>玩家获得下列各组全部适用的待遇。AI 保留原有加成。[NEWLINE]开局单位、城市产出、战斗加成、减免惩罚</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_052" Language="en_US">
+      <Text>玩家获得下列各组全部适用的待遇。AI 保留原有加成。[NEWLINE]开局单位、城市产出、战斗加成、减免惩罚</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_053" Language="zh_Hans_CN">
+      <Text>保留本组原有规则。[NEWLINE]建造者  +1[NEWLINE]军事单位  +1</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_053" Language="en_US">
+      <Text>保留本组原有规则。[NEWLINE]建造者  +1[NEWLINE]军事单位  +1</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_054" Language="zh_Hans_CN">
+      <Text>同步以下项目。[NEWLINE]建造者  +1[NEWLINE]军事单位  +1</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_054" Language="en_US">
+      <Text>同步以下项目。[NEWLINE]建造者  +1[NEWLINE]军事单位  +1</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_055" Language="zh_Hans_CN">
+      <Text>开局单位</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_055" Language="en_US">
+      <Text>开局单位</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_056" Language="zh_Hans_CN">
+      <Text>建造者  +1[NEWLINE]军事单位  +1</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_056" Language="en_US">
+      <Text>建造者  +1[NEWLINE]军事单位  +1</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_057" Language="zh_Hans_CN">
+      <Text>建造者  +1</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_057" Language="en_US">
+      <Text>建造者  +1</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_058" Language="zh_Hans_CN">
+      <Text>建城后获得额外建造者，出现时间与 AI 一致。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_058" Language="en_US">
+      <Text>建城后获得额外建造者，出现时间与 AI 一致。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_059" Language="zh_Hans_CN">
+      <Text>军事单位  +1</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_059" Language="en_US">
+      <Text>军事单位  +1</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_060" Language="zh_Hans_CN">
+      <Text>远古开局为勇士，后续时代按对应兵种发放。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_060" Language="en_US">
+      <Text>远古开局为勇士，后续时代按对应兵种发放。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_061" Language="zh_Hans_CN">
+      <Text>保留本组原有规则。[NEWLINE][ICON_PRODUCTION] 生产力  +40%[NEWLINE][ICON_GOLD] 金币  +40%[NEWLINE][ICON_SCIENCE] 科技值  +16%[NEWLINE][ICON_CULTURE] 文化值  +16%[NEWLINE][ICON_FAITH] 信仰值  +16%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_061" Language="en_US">
+      <Text>保留本组原有规则。[NEWLINE][ICON_PRODUCTION] 生产力  +40%[NEWLINE][ICON_GOLD] 金币  +40%[NEWLINE][ICON_SCIENCE] 科技值  +16%[NEWLINE][ICON_CULTURE] 文化值  +16%[NEWLINE][ICON_FAITH] 信仰值  +16%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_062" Language="zh_Hans_CN">
+      <Text>同步以下项目。[NEWLINE][ICON_PRODUCTION] 生产力  +40%[NEWLINE][ICON_GOLD] 金币  +40%[NEWLINE][ICON_SCIENCE] 科技值  +16%[NEWLINE][ICON_CULTURE] 文化值  +16%[NEWLINE][ICON_FAITH] 信仰值  +16%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_062" Language="en_US">
+      <Text>同步以下项目。[NEWLINE][ICON_PRODUCTION] 生产力  +40%[NEWLINE][ICON_GOLD] 金币  +40%[NEWLINE][ICON_SCIENCE] 科技值  +16%[NEWLINE][ICON_CULTURE] 文化值  +16%[NEWLINE][ICON_FAITH] 信仰值  +16%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_063" Language="zh_Hans_CN">
+      <Text>[ICON_PRODUCTION] 生产力  +40%[NEWLINE][ICON_GOLD] 金币  +40%[NEWLINE][ICON_SCIENCE] 科技值  +16%[NEWLINE][ICON_CULTURE] 文化值  +16%[NEWLINE][ICON_FAITH] 信仰值  +16%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_063" Language="en_US">
+      <Text>[ICON_PRODUCTION] 生产力  +40%[NEWLINE][ICON_GOLD] 金币  +40%[NEWLINE][ICON_SCIENCE] 科技值  +16%[NEWLINE][ICON_CULTURE] 文化值  +16%[NEWLINE][ICON_FAITH] 信仰值  +16%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_064" Language="zh_Hans_CN">
+      <Text>[ICON_PRODUCTION] 生产力  +40%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_064" Language="en_US">
+      <Text>[ICON_PRODUCTION] 生产力  +40%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_065" Language="zh_Hans_CN">
+      <Text>[ICON_GOLD] 金币  +40%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_065" Language="en_US">
+      <Text>[ICON_GOLD] 金币  +40%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_066" Language="zh_Hans_CN">
+      <Text>[ICON_SCIENCE] 科技值  +16%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_066" Language="en_US">
+      <Text>[ICON_SCIENCE] 科技值  +16%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_067" Language="zh_Hans_CN">
+      <Text>[ICON_CULTURE] 文化值  +16%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_067" Language="en_US">
+      <Text>[ICON_CULTURE] 文化值  +16%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_068" Language="zh_Hans_CN">
+      <Text>[ICON_FAITH] 信仰值  +16%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_068" Language="en_US">
+      <Text>[ICON_FAITH] 信仰值  +16%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_069" Language="zh_Hans_CN">
+      <Text>保留本组原有规则。[NEWLINE]战斗力  +1[NEWLINE]战斗经验  +20%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_069" Language="en_US">
+      <Text>保留本组原有规则。[NEWLINE]战斗力  +1[NEWLINE]战斗经验  +20%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_070" Language="zh_Hans_CN">
+      <Text>同步以下项目。[NEWLINE]战斗力  +1[NEWLINE]战斗经验  +20%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_070" Language="en_US">
+      <Text>同步以下项目。[NEWLINE]战斗力  +1[NEWLINE]战斗经验  +20%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_071" Language="zh_Hans_CN">
+      <Text>战斗力  +1[NEWLINE]战斗经验  +20%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_071" Language="en_US">
+      <Text>战斗力  +1[NEWLINE]战斗经验  +20%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_072" Language="zh_Hans_CN">
+      <Text>战斗力  +1</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_072" Language="en_US">
+      <Text>战斗力  +1</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_073" Language="zh_Hans_CN">
+      <Text>让玩家单位获得与当前难度 AI 相同的战斗力修正。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_073" Language="en_US">
+      <Text>让玩家单位获得与当前难度 AI 相同的战斗力修正。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_074" Language="zh_Hans_CN">
+      <Text>战斗经验  +20%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_074" Language="en_US">
+      <Text>战斗经验  +20%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_075" Language="zh_Hans_CN">
+      <Text>保留本组原有规则。[NEWLINE]清剿营地  免扣金币</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_075" Language="en_US">
+      <Text>保留本组原有规则。[NEWLINE]清剿营地  免扣金币</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_076" Language="zh_Hans_CN">
+      <Text>同步以下项目。[NEWLINE]清剿营地  免扣金币</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_076" Language="en_US">
+      <Text>同步以下项目。[NEWLINE]清剿营地  免扣金币</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_077" Language="zh_Hans_CN">
+      <Text>减免惩罚</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_077" Language="en_US">
+      <Text>减免惩罚</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_078" Language="zh_Hans_CN">
+      <Text>清剿营地  免扣金币</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_078" Language="en_US">
+      <Text>清剿营地  免扣金币</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_079" Language="zh_Hans_CN">
+      <Text>取消仅针对玩家的高难度清剿奖励扣减。基础金额仍随速度及其他规则变化。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_079" Language="en_US">
+      <Text>取消仅针对玩家的高难度清剿奖励扣减。基础金额仍随速度及其他规则变化。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_080" Language="zh_Hans_CN">
+      <Text>玩家获得下列各组全部适用的待遇。AI 保留原有加成。[NEWLINE]开局单位、城市产出、战斗加成、减免惩罚、和而不同</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_080" Language="en_US">
+      <Text>玩家获得下列各组全部适用的待遇。AI 保留原有加成。[NEWLINE]开局单位、城市产出、战斗加成、减免惩罚、和而不同</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_081" Language="zh_Hans_CN">
+      <Text>保留本组原有规则。[NEWLINE]建造者  +1[NEWLINE]军事单位  随时代变化</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_081" Language="en_US">
+      <Text>保留本组原有规则。[NEWLINE]建造者  +1[NEWLINE]军事单位  随时代变化</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_082" Language="zh_Hans_CN">
+      <Text>同步以下项目。[NEWLINE]建造者  +1[NEWLINE]军事单位  随时代变化</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_082" Language="en_US">
+      <Text>同步以下项目。[NEWLINE]建造者  +1[NEWLINE]军事单位  随时代变化</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_083" Language="zh_Hans_CN">
+      <Text>建造者  +1[NEWLINE]军事单位  随时代变化</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_083" Language="en_US">
+      <Text>建造者  +1[NEWLINE]军事单位  随时代变化</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_084" Language="zh_Hans_CN">
+      <Text>军事单位  随时代变化</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_084" Language="en_US">
+      <Text>军事单位  随时代变化</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_085" Language="zh_Hans_CN">
+      <Text>远古开局为勇士，后续时代按对应兵种发放。和而不同会改变前两个时代的数量与发放时间，侦察兵单独选择。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_085" Language="en_US">
+      <Text>远古开局为勇士，后续时代按对应兵种发放。和而不同会改变前两个时代的数量与发放时间，侦察兵单独选择。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_086" Language="zh_Hans_CN">
+      <Text>保留本组原有规则。[NEWLINE][ICON_PRODUCTION] 生产力  +24%，每时代 +10%[NEWLINE][ICON_GOLD] 金币  +10%，每时代 +4%[NEWLINE][ICON_SCIENCE] 科技值  +24%，每时代 +10%[NEWLINE][ICON_CULTURE] 文化值  +24%，每时代 +10%[NEWLINE][ICON_FAITH] 信仰值  +4%，每时代 +4%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_086" Language="en_US">
+      <Text>保留本组原有规则。[NEWLINE][ICON_PRODUCTION] 生产力  +24%，每时代 +10%[NEWLINE][ICON_GOLD] 金币  +10%，每时代 +4%[NEWLINE][ICON_SCIENCE] 科技值  +24%，每时代 +10%[NEWLINE][ICON_CULTURE] 文化值  +24%，每时代 +10%[NEWLINE][ICON_FAITH] 信仰值  +4%，每时代 +4%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_087" Language="zh_Hans_CN">
+      <Text>同步以下项目。[NEWLINE][ICON_PRODUCTION] 生产力  +24%，每时代 +10%[NEWLINE][ICON_GOLD] 金币  +10%，每时代 +4%[NEWLINE][ICON_SCIENCE] 科技值  +24%，每时代 +10%[NEWLINE][ICON_CULTURE] 文化值  +24%，每时代 +10%[NEWLINE][ICON_FAITH] 信仰值  +4%，每时代 +4%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_087" Language="en_US">
+      <Text>同步以下项目。[NEWLINE][ICON_PRODUCTION] 生产力  +24%，每时代 +10%[NEWLINE][ICON_GOLD] 金币  +10%，每时代 +4%[NEWLINE][ICON_SCIENCE] 科技值  +24%，每时代 +10%[NEWLINE][ICON_CULTURE] 文化值  +24%，每时代 +10%[NEWLINE][ICON_FAITH] 信仰值  +4%，每时代 +4%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_088" Language="zh_Hans_CN">
+      <Text>[ICON_PRODUCTION] 生产力  +24%，每时代 +10%[NEWLINE][ICON_GOLD] 金币  +10%，每时代 +4%[NEWLINE][ICON_SCIENCE] 科技值  +24%，每时代 +10%[NEWLINE][ICON_CULTURE] 文化值  +24%，每时代 +10%[NEWLINE][ICON_FAITH] 信仰值  +4%，每时代 +4%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_088" Language="en_US">
+      <Text>[ICON_PRODUCTION] 生产力  +24%，每时代 +10%[NEWLINE][ICON_GOLD] 金币  +10%，每时代 +4%[NEWLINE][ICON_SCIENCE] 科技值  +24%，每时代 +10%[NEWLINE][ICON_CULTURE] 文化值  +24%，每时代 +10%[NEWLINE][ICON_FAITH] 信仰值  +4%，每时代 +4%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_089" Language="zh_Hans_CN">
+      <Text>[ICON_PRODUCTION] 生产力  +24%，每时代 +10%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_089" Language="en_US">
+      <Text>[ICON_PRODUCTION] 生产力  +24%，每时代 +10%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_090" Language="zh_Hans_CN">
+      <Text>[ICON_GOLD] 金币  +10%，每时代 +4%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_090" Language="en_US">
+      <Text>[ICON_GOLD] 金币  +10%，每时代 +4%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_091" Language="zh_Hans_CN">
+      <Text>[ICON_SCIENCE] 科技值  +24%，每时代 +10%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_091" Language="en_US">
+      <Text>[ICON_SCIENCE] 科技值  +24%，每时代 +10%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_092" Language="zh_Hans_CN">
+      <Text>[ICON_CULTURE] 文化值  +24%，每时代 +10%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_092" Language="en_US">
+      <Text>[ICON_CULTURE] 文化值  +24%，每时代 +10%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_093" Language="zh_Hans_CN">
+      <Text>[ICON_FAITH] 信仰值  +4%，每时代 +4%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_093" Language="en_US">
+      <Text>[ICON_FAITH] 信仰值  +4%，每时代 +4%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_094" Language="zh_Hans_CN">
+      <Text>保留本组原有规则。[NEWLINE]开拓者  +1[NEWLINE]建造者  +1[NEWLINE]军事单位  +2</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_094" Language="en_US">
+      <Text>保留本组原有规则。[NEWLINE]开拓者  +1[NEWLINE]建造者  +1[NEWLINE]军事单位  +2</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_095" Language="zh_Hans_CN">
+      <Text>同步以下项目。[NEWLINE]开拓者  +1[NEWLINE]建造者  +1[NEWLINE]军事单位  +2</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_095" Language="en_US">
+      <Text>同步以下项目。[NEWLINE]开拓者  +1[NEWLINE]建造者  +1[NEWLINE]军事单位  +2</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_096" Language="zh_Hans_CN">
+      <Text>开拓者  +1[NEWLINE]建造者  +1[NEWLINE]军事单位  +2</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_096" Language="en_US">
+      <Text>开拓者  +1[NEWLINE]建造者  +1[NEWLINE]军事单位  +2</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_097" Language="zh_Hans_CN">
+      <Text>开拓者  +1</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_097" Language="en_US">
+      <Text>开拓者  +1</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_098" Language="zh_Hans_CN">
+      <Text>建城时陆续获得额外开拓者。基础开拓者照常保留。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_098" Language="en_US">
+      <Text>建城时陆续获得额外开拓者。基础开拓者照常保留。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_099" Language="zh_Hans_CN">
+      <Text>军事单位  +2</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_099" Language="en_US">
+      <Text>军事单位  +2</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_100" Language="zh_Hans_CN">
+      <Text>保留本组原有规则。[NEWLINE][ICON_PRODUCTION] 生产力  +60%[NEWLINE][ICON_GOLD] 金币  +60%[NEWLINE][ICON_SCIENCE] 科技值  +24%[NEWLINE][ICON_CULTURE] 文化值  +24%[NEWLINE][ICON_FAITH] 信仰值  +24%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_100" Language="en_US">
+      <Text>保留本组原有规则。[NEWLINE][ICON_PRODUCTION] 生产力  +60%[NEWLINE][ICON_GOLD] 金币  +60%[NEWLINE][ICON_SCIENCE] 科技值  +24%[NEWLINE][ICON_CULTURE] 文化值  +24%[NEWLINE][ICON_FAITH] 信仰值  +24%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_101" Language="zh_Hans_CN">
+      <Text>同步以下项目。[NEWLINE][ICON_PRODUCTION] 生产力  +60%[NEWLINE][ICON_GOLD] 金币  +60%[NEWLINE][ICON_SCIENCE] 科技值  +24%[NEWLINE][ICON_CULTURE] 文化值  +24%[NEWLINE][ICON_FAITH] 信仰值  +24%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_101" Language="en_US">
+      <Text>同步以下项目。[NEWLINE][ICON_PRODUCTION] 生产力  +60%[NEWLINE][ICON_GOLD] 金币  +60%[NEWLINE][ICON_SCIENCE] 科技值  +24%[NEWLINE][ICON_CULTURE] 文化值  +24%[NEWLINE][ICON_FAITH] 信仰值  +24%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_102" Language="zh_Hans_CN">
+      <Text>[ICON_PRODUCTION] 生产力  +60%[NEWLINE][ICON_GOLD] 金币  +60%[NEWLINE][ICON_SCIENCE] 科技值  +24%[NEWLINE][ICON_CULTURE] 文化值  +24%[NEWLINE][ICON_FAITH] 信仰值  +24%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_102" Language="en_US">
+      <Text>[ICON_PRODUCTION] 生产力  +60%[NEWLINE][ICON_GOLD] 金币  +60%[NEWLINE][ICON_SCIENCE] 科技值  +24%[NEWLINE][ICON_CULTURE] 文化值  +24%[NEWLINE][ICON_FAITH] 信仰值  +24%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_103" Language="zh_Hans_CN">
+      <Text>[ICON_PRODUCTION] 生产力  +60%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_103" Language="en_US">
+      <Text>[ICON_PRODUCTION] 生产力  +60%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_104" Language="zh_Hans_CN">
+      <Text>[ICON_GOLD] 金币  +60%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_104" Language="en_US">
+      <Text>[ICON_GOLD] 金币  +60%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_105" Language="zh_Hans_CN">
+      <Text>[ICON_SCIENCE] 科技值  +24%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_105" Language="en_US">
+      <Text>[ICON_SCIENCE] 科技值  +24%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_106" Language="zh_Hans_CN">
+      <Text>[ICON_CULTURE] 文化值  +24%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_106" Language="en_US">
+      <Text>[ICON_CULTURE] 文化值  +24%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_107" Language="zh_Hans_CN">
+      <Text>[ICON_FAITH] 信仰值  +24%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_107" Language="en_US">
+      <Text>[ICON_FAITH] 信仰值  +24%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_108" Language="zh_Hans_CN">
+      <Text>保留本组原有规则。[NEWLINE]战斗力  +2[NEWLINE]战斗经验  +30%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_108" Language="en_US">
+      <Text>保留本组原有规则。[NEWLINE]战斗力  +2[NEWLINE]战斗经验  +30%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_109" Language="zh_Hans_CN">
+      <Text>同步以下项目。[NEWLINE]战斗力  +2[NEWLINE]战斗经验  +30%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_109" Language="en_US">
+      <Text>同步以下项目。[NEWLINE]战斗力  +2[NEWLINE]战斗经验  +30%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_110" Language="zh_Hans_CN">
+      <Text>战斗力  +2[NEWLINE]战斗经验  +30%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_110" Language="en_US">
+      <Text>战斗力  +2[NEWLINE]战斗经验  +30%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_111" Language="zh_Hans_CN">
+      <Text>战斗力  +2</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_111" Language="en_US">
+      <Text>战斗力  +2</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_112" Language="zh_Hans_CN">
+      <Text>战斗经验  +30%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_112" Language="en_US">
+      <Text>战斗经验  +30%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_113" Language="zh_Hans_CN">
+      <Text>保留本组原有规则。[NEWLINE]清剿营地  免扣金币[NEWLINE]占领城市  免除戒严惩罚</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_113" Language="en_US">
+      <Text>保留本组原有规则。[NEWLINE]清剿营地  免扣金币[NEWLINE]占领城市  免除戒严惩罚</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_114" Language="zh_Hans_CN">
+      <Text>同步以下项目。[NEWLINE]清剿营地  免扣金币[NEWLINE]占领城市  免除戒严惩罚</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_114" Language="en_US">
+      <Text>同步以下项目。[NEWLINE]清剿营地  免扣金币[NEWLINE]占领城市  免除戒严惩罚</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_115" Language="zh_Hans_CN">
+      <Text>清剿营地  免扣金币[NEWLINE]占领城市  免除戒严惩罚</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_115" Language="en_US">
+      <Text>清剿营地  免扣金币[NEWLINE]占领城市  免除戒严惩罚</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_116" Language="zh_Hans_CN">
+      <Text>占领城市  免除戒严惩罚</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_116" Language="en_US">
+      <Text>占领城市  免除戒严惩罚</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_117" Language="zh_Hans_CN">
+      <Text>取消皇帝及以上仅针对玩家的戒严修正（-3）。其他忠诚度规则照常生效。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_117" Language="en_US">
+      <Text>取消皇帝及以上仅针对玩家的戒严修正（-3）。其他忠诚度规则照常生效。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_118" Language="zh_Hans_CN">
+      <Text>保留本组原有规则。[NEWLINE]开拓者  +1[NEWLINE]建造者  +1[NEWLINE]军事单位  随时代变化[NEWLINE]侦察兵  +2（远古、古典）</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_118" Language="en_US">
+      <Text>保留本组原有规则。[NEWLINE]开拓者  +1[NEWLINE]建造者  +1[NEWLINE]军事单位  随时代变化[NEWLINE]侦察兵  +2（远古、古典）</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_119" Language="zh_Hans_CN">
+      <Text>同步以下项目。[NEWLINE]开拓者  +1[NEWLINE]建造者  +1[NEWLINE]军事单位  随时代变化[NEWLINE]侦察兵  +2（远古、古典）</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_119" Language="en_US">
+      <Text>同步以下项目。[NEWLINE]开拓者  +1[NEWLINE]建造者  +1[NEWLINE]军事单位  随时代变化[NEWLINE]侦察兵  +2（远古、古典）</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_120" Language="zh_Hans_CN">
+      <Text>开拓者  +1[NEWLINE]建造者  +1[NEWLINE]军事单位  随时代变化[NEWLINE]侦察兵  +2（远古、古典）</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_120" Language="en_US">
+      <Text>开拓者  +1[NEWLINE]建造者  +1[NEWLINE]军事单位  随时代变化[NEWLINE]侦察兵  +2（远古、古典）</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_121" Language="zh_Hans_CN">
+      <Text>侦察兵  +2（远古、古典）</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_121" Language="en_US">
+      <Text>侦察兵  +2（远古、古典）</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_122" Language="zh_Hans_CN">
+      <Text>和而不同在远古和古典开局提供额外侦察兵，其他时代无此奖励。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_122" Language="en_US">
+      <Text>和而不同在远古和古典开局提供额外侦察兵，其他时代无此奖励。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_123" Language="zh_Hans_CN">
+      <Text>保留本组原有规则。[NEWLINE][ICON_PRODUCTION] 生产力  +36%，每时代 +15%[NEWLINE][ICON_GOLD] 金币  +15%，每时代 +6%[NEWLINE][ICON_SCIENCE] 科技值  +36%，每时代 +15%[NEWLINE][ICON_CULTURE] 文化值  +36%，每时代 +15%[NEWLINE][ICON_FAITH] 信仰值  +6%，每时代 +6%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_123" Language="en_US">
+      <Text>保留本组原有规则。[NEWLINE][ICON_PRODUCTION] 生产力  +36%，每时代 +15%[NEWLINE][ICON_GOLD] 金币  +15%，每时代 +6%[NEWLINE][ICON_SCIENCE] 科技值  +36%，每时代 +15%[NEWLINE][ICON_CULTURE] 文化值  +36%，每时代 +15%[NEWLINE][ICON_FAITH] 信仰值  +6%，每时代 +6%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_124" Language="zh_Hans_CN">
+      <Text>同步以下项目。[NEWLINE][ICON_PRODUCTION] 生产力  +36%，每时代 +15%[NEWLINE][ICON_GOLD] 金币  +15%，每时代 +6%[NEWLINE][ICON_SCIENCE] 科技值  +36%，每时代 +15%[NEWLINE][ICON_CULTURE] 文化值  +36%，每时代 +15%[NEWLINE][ICON_FAITH] 信仰值  +6%，每时代 +6%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_124" Language="en_US">
+      <Text>同步以下项目。[NEWLINE][ICON_PRODUCTION] 生产力  +36%，每时代 +15%[NEWLINE][ICON_GOLD] 金币  +15%，每时代 +6%[NEWLINE][ICON_SCIENCE] 科技值  +36%，每时代 +15%[NEWLINE][ICON_CULTURE] 文化值  +36%，每时代 +15%[NEWLINE][ICON_FAITH] 信仰值  +6%，每时代 +6%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_125" Language="zh_Hans_CN">
+      <Text>[ICON_PRODUCTION] 生产力  +36%，每时代 +15%[NEWLINE][ICON_GOLD] 金币  +15%，每时代 +6%[NEWLINE][ICON_SCIENCE] 科技值  +36%，每时代 +15%[NEWLINE][ICON_CULTURE] 文化值  +36%，每时代 +15%[NEWLINE][ICON_FAITH] 信仰值  +6%，每时代 +6%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_125" Language="en_US">
+      <Text>[ICON_PRODUCTION] 生产力  +36%，每时代 +15%[NEWLINE][ICON_GOLD] 金币  +15%，每时代 +6%[NEWLINE][ICON_SCIENCE] 科技值  +36%，每时代 +15%[NEWLINE][ICON_CULTURE] 文化值  +36%，每时代 +15%[NEWLINE][ICON_FAITH] 信仰值  +6%，每时代 +6%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_126" Language="zh_Hans_CN">
+      <Text>[ICON_PRODUCTION] 生产力  +36%，每时代 +15%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_126" Language="en_US">
+      <Text>[ICON_PRODUCTION] 生产力  +36%，每时代 +15%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_127" Language="zh_Hans_CN">
+      <Text>[ICON_GOLD] 金币  +15%，每时代 +6%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_127" Language="en_US">
+      <Text>[ICON_GOLD] 金币  +15%，每时代 +6%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_128" Language="zh_Hans_CN">
+      <Text>[ICON_SCIENCE] 科技值  +36%，每时代 +15%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_128" Language="en_US">
+      <Text>[ICON_SCIENCE] 科技值  +36%，每时代 +15%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_129" Language="zh_Hans_CN">
+      <Text>[ICON_CULTURE] 文化值  +36%，每时代 +15%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_129" Language="en_US">
+      <Text>[ICON_CULTURE] 文化值  +36%，每时代 +15%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_130" Language="zh_Hans_CN">
+      <Text>[ICON_FAITH] 信仰值  +6%，每时代 +6%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_130" Language="en_US">
+      <Text>[ICON_FAITH] 信仰值  +6%，每时代 +6%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_131" Language="zh_Hans_CN">
+      <Text>保留本组原有规则。[NEWLINE]每城住房  +1[NEWLINE]每城宜居度  +1[NEWLINE]区域与建筑  额外伟人点</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_131" Language="en_US">
+      <Text>保留本组原有规则。[NEWLINE]每城住房  +1[NEWLINE]每城宜居度  +1[NEWLINE]区域与建筑  额外伟人点</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_132" Language="zh_Hans_CN">
+      <Text>同步以下项目。[NEWLINE]每城住房  +1[NEWLINE]每城宜居度  +1[NEWLINE]区域与建筑  额外伟人点</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_132" Language="en_US">
+      <Text>同步以下项目。[NEWLINE]每城住房  +1[NEWLINE]每城宜居度  +1[NEWLINE]区域与建筑  额外伟人点</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_133" Language="zh_Hans_CN">
+      <Text>每城住房  +1[NEWLINE]每城宜居度  +1[NEWLINE]区域与建筑  额外伟人点</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_133" Language="en_US">
+      <Text>每城住房  +1[NEWLINE]每城宜居度  +1[NEWLINE]区域与建筑  额外伟人点</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_134" Language="zh_Hans_CN">
+      <Text>每城住房  +1</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_134" Language="en_US">
+      <Text>每城住房  +1</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_135" Language="zh_Hans_CN">
+      <Text>同步和而不同为高难度 AI 城市提供的额外住房。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_135" Language="en_US">
+      <Text>同步和而不同为高难度 AI 城市提供的额外住房。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_136" Language="zh_Hans_CN">
+      <Text>每城宜居度  +1</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_136" Language="en_US">
+      <Text>每城宜居度  +1</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_137" Language="zh_Hans_CN">
+      <Text>同步和而不同为高难度 AI 城市提供的额外宜居度。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_137" Language="en_US">
+      <Text>同步和而不同为高难度 AI 城市提供的额外宜居度。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_138" Language="zh_Hans_CN">
+      <Text>保留本组原有规则。[NEWLINE]开拓者  +1[NEWLINE]建造者  +2[NEWLINE]军事单位  +3</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_138" Language="en_US">
+      <Text>保留本组原有规则。[NEWLINE]开拓者  +1[NEWLINE]建造者  +2[NEWLINE]军事单位  +3</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_139" Language="zh_Hans_CN">
+      <Text>同步以下项目。[NEWLINE]开拓者  +1[NEWLINE]建造者  +2[NEWLINE]军事单位  +3</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_139" Language="en_US">
+      <Text>同步以下项目。[NEWLINE]开拓者  +1[NEWLINE]建造者  +2[NEWLINE]军事单位  +3</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_140" Language="zh_Hans_CN">
+      <Text>开拓者  +1[NEWLINE]建造者  +2[NEWLINE]军事单位  +3</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_140" Language="en_US">
+      <Text>开拓者  +1[NEWLINE]建造者  +2[NEWLINE]军事单位  +3</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_141" Language="zh_Hans_CN">
+      <Text>建造者  +2</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_141" Language="en_US">
+      <Text>建造者  +2</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_142" Language="zh_Hans_CN">
+      <Text>军事单位  +3</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_142" Language="en_US">
+      <Text>军事单位  +3</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_143" Language="zh_Hans_CN">
+      <Text>保留本组原有规则。[NEWLINE][ICON_PRODUCTION] 生产力  +80%[NEWLINE][ICON_GOLD] 金币  +80%[NEWLINE][ICON_SCIENCE] 科技值  +32%[NEWLINE][ICON_CULTURE] 文化值  +32%[NEWLINE][ICON_FAITH] 信仰值  +32%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_143" Language="en_US">
+      <Text>保留本组原有规则。[NEWLINE][ICON_PRODUCTION] 生产力  +80%[NEWLINE][ICON_GOLD] 金币  +80%[NEWLINE][ICON_SCIENCE] 科技值  +32%[NEWLINE][ICON_CULTURE] 文化值  +32%[NEWLINE][ICON_FAITH] 信仰值  +32%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_144" Language="zh_Hans_CN">
+      <Text>同步以下项目。[NEWLINE][ICON_PRODUCTION] 生产力  +80%[NEWLINE][ICON_GOLD] 金币  +80%[NEWLINE][ICON_SCIENCE] 科技值  +32%[NEWLINE][ICON_CULTURE] 文化值  +32%[NEWLINE][ICON_FAITH] 信仰值  +32%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_144" Language="en_US">
+      <Text>同步以下项目。[NEWLINE][ICON_PRODUCTION] 生产力  +80%[NEWLINE][ICON_GOLD] 金币  +80%[NEWLINE][ICON_SCIENCE] 科技值  +32%[NEWLINE][ICON_CULTURE] 文化值  +32%[NEWLINE][ICON_FAITH] 信仰值  +32%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_145" Language="zh_Hans_CN">
+      <Text>[ICON_PRODUCTION] 生产力  +80%[NEWLINE][ICON_GOLD] 金币  +80%[NEWLINE][ICON_SCIENCE] 科技值  +32%[NEWLINE][ICON_CULTURE] 文化值  +32%[NEWLINE][ICON_FAITH] 信仰值  +32%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_145" Language="en_US">
+      <Text>[ICON_PRODUCTION] 生产力  +80%[NEWLINE][ICON_GOLD] 金币  +80%[NEWLINE][ICON_SCIENCE] 科技值  +32%[NEWLINE][ICON_CULTURE] 文化值  +32%[NEWLINE][ICON_FAITH] 信仰值  +32%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_146" Language="zh_Hans_CN">
+      <Text>[ICON_PRODUCTION] 生产力  +80%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_146" Language="en_US">
+      <Text>[ICON_PRODUCTION] 生产力  +80%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_147" Language="zh_Hans_CN">
+      <Text>[ICON_GOLD] 金币  +80%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_147" Language="en_US">
+      <Text>[ICON_GOLD] 金币  +80%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_148" Language="zh_Hans_CN">
+      <Text>[ICON_SCIENCE] 科技值  +32%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_148" Language="en_US">
+      <Text>[ICON_SCIENCE] 科技值  +32%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_149" Language="zh_Hans_CN">
+      <Text>[ICON_CULTURE] 文化值  +32%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_149" Language="en_US">
+      <Text>[ICON_CULTURE] 文化值  +32%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_150" Language="zh_Hans_CN">
+      <Text>[ICON_FAITH] 信仰值  +32%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_150" Language="en_US">
+      <Text>[ICON_FAITH] 信仰值  +32%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_151" Language="zh_Hans_CN">
+      <Text>保留本组原有规则。[NEWLINE]战斗力  +3[NEWLINE]战斗经验  +40%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_151" Language="en_US">
+      <Text>保留本组原有规则。[NEWLINE]战斗力  +3[NEWLINE]战斗经验  +40%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_152" Language="zh_Hans_CN">
+      <Text>同步以下项目。[NEWLINE]战斗力  +3[NEWLINE]战斗经验  +40%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_152" Language="en_US">
+      <Text>同步以下项目。[NEWLINE]战斗力  +3[NEWLINE]战斗经验  +40%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_153" Language="zh_Hans_CN">
+      <Text>战斗力  +3[NEWLINE]战斗经验  +40%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_153" Language="en_US">
+      <Text>战斗力  +3[NEWLINE]战斗经验  +40%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_154" Language="zh_Hans_CN">
+      <Text>战斗力  +3</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_154" Language="en_US">
+      <Text>战斗力  +3</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_155" Language="zh_Hans_CN">
+      <Text>战斗经验  +40%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_155" Language="en_US">
+      <Text>战斗经验  +40%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_156" Language="zh_Hans_CN">
+      <Text>保留本组原有规则。[NEWLINE]开拓者  +1[NEWLINE]建造者  +2[NEWLINE]军事单位  随时代变化[NEWLINE]侦察兵  +2（远古、古典）</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_156" Language="en_US">
+      <Text>保留本组原有规则。[NEWLINE]开拓者  +1[NEWLINE]建造者  +2[NEWLINE]军事单位  随时代变化[NEWLINE]侦察兵  +2（远古、古典）</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_157" Language="zh_Hans_CN">
+      <Text>同步以下项目。[NEWLINE]开拓者  +1[NEWLINE]建造者  +2[NEWLINE]军事单位  随时代变化[NEWLINE]侦察兵  +2（远古、古典）</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_157" Language="en_US">
+      <Text>同步以下项目。[NEWLINE]开拓者  +1[NEWLINE]建造者  +2[NEWLINE]军事单位  随时代变化[NEWLINE]侦察兵  +2（远古、古典）</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_158" Language="zh_Hans_CN">
+      <Text>开拓者  +1[NEWLINE]建造者  +2[NEWLINE]军事单位  随时代变化[NEWLINE]侦察兵  +2（远古、古典）</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_158" Language="en_US">
+      <Text>开拓者  +1[NEWLINE]建造者  +2[NEWLINE]军事单位  随时代变化[NEWLINE]侦察兵  +2（远古、古典）</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_159" Language="zh_Hans_CN">
+      <Text>保留本组原有规则。[NEWLINE][ICON_PRODUCTION] 生产力  +48%，每时代 +20%[NEWLINE][ICON_GOLD] 金币  +20%，每时代 +8%[NEWLINE][ICON_SCIENCE] 科技值  +48%，每时代 +20%[NEWLINE][ICON_CULTURE] 文化值  +48%，每时代 +20%[NEWLINE][ICON_FAITH] 信仰值  +8%，每时代 +8%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_159" Language="en_US">
+      <Text>保留本组原有规则。[NEWLINE][ICON_PRODUCTION] 生产力  +48%，每时代 +20%[NEWLINE][ICON_GOLD] 金币  +20%，每时代 +8%[NEWLINE][ICON_SCIENCE] 科技值  +48%，每时代 +20%[NEWLINE][ICON_CULTURE] 文化值  +48%，每时代 +20%[NEWLINE][ICON_FAITH] 信仰值  +8%，每时代 +8%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_160" Language="zh_Hans_CN">
+      <Text>同步以下项目。[NEWLINE][ICON_PRODUCTION] 生产力  +48%，每时代 +20%[NEWLINE][ICON_GOLD] 金币  +20%，每时代 +8%[NEWLINE][ICON_SCIENCE] 科技值  +48%，每时代 +20%[NEWLINE][ICON_CULTURE] 文化值  +48%，每时代 +20%[NEWLINE][ICON_FAITH] 信仰值  +8%，每时代 +8%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_160" Language="en_US">
+      <Text>同步以下项目。[NEWLINE][ICON_PRODUCTION] 生产力  +48%，每时代 +20%[NEWLINE][ICON_GOLD] 金币  +20%，每时代 +8%[NEWLINE][ICON_SCIENCE] 科技值  +48%，每时代 +20%[NEWLINE][ICON_CULTURE] 文化值  +48%，每时代 +20%[NEWLINE][ICON_FAITH] 信仰值  +8%，每时代 +8%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_161" Language="zh_Hans_CN">
+      <Text>[ICON_PRODUCTION] 生产力  +48%，每时代 +20%[NEWLINE][ICON_GOLD] 金币  +20%，每时代 +8%[NEWLINE][ICON_SCIENCE] 科技值  +48%，每时代 +20%[NEWLINE][ICON_CULTURE] 文化值  +48%，每时代 +20%[NEWLINE][ICON_FAITH] 信仰值  +8%，每时代 +8%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_161" Language="en_US">
+      <Text>[ICON_PRODUCTION] 生产力  +48%，每时代 +20%[NEWLINE][ICON_GOLD] 金币  +20%，每时代 +8%[NEWLINE][ICON_SCIENCE] 科技值  +48%，每时代 +20%[NEWLINE][ICON_CULTURE] 文化值  +48%，每时代 +20%[NEWLINE][ICON_FAITH] 信仰值  +8%，每时代 +8%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_162" Language="zh_Hans_CN">
+      <Text>[ICON_PRODUCTION] 生产力  +48%，每时代 +20%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_162" Language="en_US">
+      <Text>[ICON_PRODUCTION] 生产力  +48%，每时代 +20%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_163" Language="zh_Hans_CN">
+      <Text>[ICON_GOLD] 金币  +20%，每时代 +8%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_163" Language="en_US">
+      <Text>[ICON_GOLD] 金币  +20%，每时代 +8%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_164" Language="zh_Hans_CN">
+      <Text>[ICON_SCIENCE] 科技值  +48%，每时代 +20%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_164" Language="en_US">
+      <Text>[ICON_SCIENCE] 科技值  +48%，每时代 +20%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_165" Language="zh_Hans_CN">
+      <Text>[ICON_CULTURE] 文化值  +48%，每时代 +20%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_165" Language="en_US">
+      <Text>[ICON_CULTURE] 文化值  +48%，每时代 +20%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_166" Language="zh_Hans_CN">
+      <Text>[ICON_FAITH] 信仰值  +8%，每时代 +8%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_166" Language="en_US">
+      <Text>[ICON_FAITH] 信仰值  +8%，每时代 +8%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_167" Language="zh_Hans_CN">
+      <Text>保留本组原有规则。[NEWLINE]开拓者  +2[NEWLINE]建造者  +2[NEWLINE]军事单位  +4</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_167" Language="en_US">
+      <Text>保留本组原有规则。[NEWLINE]开拓者  +2[NEWLINE]建造者  +2[NEWLINE]军事单位  +4</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_168" Language="zh_Hans_CN">
+      <Text>同步以下项目。[NEWLINE]开拓者  +2[NEWLINE]建造者  +2[NEWLINE]军事单位  +4</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_168" Language="en_US">
+      <Text>同步以下项目。[NEWLINE]开拓者  +2[NEWLINE]建造者  +2[NEWLINE]军事单位  +4</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_169" Language="zh_Hans_CN">
+      <Text>开拓者  +2[NEWLINE]建造者  +2[NEWLINE]军事单位  +4</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_169" Language="en_US">
+      <Text>开拓者  +2[NEWLINE]建造者  +2[NEWLINE]军事单位  +4</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_170" Language="zh_Hans_CN">
+      <Text>开拓者  +2</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_170" Language="en_US">
+      <Text>开拓者  +2</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_171" Language="zh_Hans_CN">
+      <Text>军事单位  +4</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_171" Language="en_US">
+      <Text>军事单位  +4</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_172" Language="zh_Hans_CN">
+      <Text>保留本组原有规则。[NEWLINE][ICON_PRODUCTION] 生产力  +100%[NEWLINE][ICON_GOLD] 金币  +100%[NEWLINE][ICON_SCIENCE] 科技值  +40%[NEWLINE][ICON_CULTURE] 文化值  +40%[NEWLINE][ICON_FAITH] 信仰值  +40%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_172" Language="en_US">
+      <Text>保留本组原有规则。[NEWLINE][ICON_PRODUCTION] 生产力  +100%[NEWLINE][ICON_GOLD] 金币  +100%[NEWLINE][ICON_SCIENCE] 科技值  +40%[NEWLINE][ICON_CULTURE] 文化值  +40%[NEWLINE][ICON_FAITH] 信仰值  +40%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_173" Language="zh_Hans_CN">
+      <Text>同步以下项目。[NEWLINE][ICON_PRODUCTION] 生产力  +100%[NEWLINE][ICON_GOLD] 金币  +100%[NEWLINE][ICON_SCIENCE] 科技值  +40%[NEWLINE][ICON_CULTURE] 文化值  +40%[NEWLINE][ICON_FAITH] 信仰值  +40%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_173" Language="en_US">
+      <Text>同步以下项目。[NEWLINE][ICON_PRODUCTION] 生产力  +100%[NEWLINE][ICON_GOLD] 金币  +100%[NEWLINE][ICON_SCIENCE] 科技值  +40%[NEWLINE][ICON_CULTURE] 文化值  +40%[NEWLINE][ICON_FAITH] 信仰值  +40%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_174" Language="zh_Hans_CN">
+      <Text>[ICON_PRODUCTION] 生产力  +100%[NEWLINE][ICON_GOLD] 金币  +100%[NEWLINE][ICON_SCIENCE] 科技值  +40%[NEWLINE][ICON_CULTURE] 文化值  +40%[NEWLINE][ICON_FAITH] 信仰值  +40%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_174" Language="en_US">
+      <Text>[ICON_PRODUCTION] 生产力  +100%[NEWLINE][ICON_GOLD] 金币  +100%[NEWLINE][ICON_SCIENCE] 科技值  +40%[NEWLINE][ICON_CULTURE] 文化值  +40%[NEWLINE][ICON_FAITH] 信仰值  +40%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_175" Language="zh_Hans_CN">
+      <Text>[ICON_PRODUCTION] 生产力  +100%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_175" Language="en_US">
+      <Text>[ICON_PRODUCTION] 生产力  +100%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_176" Language="zh_Hans_CN">
+      <Text>[ICON_GOLD] 金币  +100%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_176" Language="en_US">
+      <Text>[ICON_GOLD] 金币  +100%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_177" Language="zh_Hans_CN">
+      <Text>[ICON_SCIENCE] 科技值  +40%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_177" Language="en_US">
+      <Text>[ICON_SCIENCE] 科技值  +40%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_178" Language="zh_Hans_CN">
+      <Text>[ICON_CULTURE] 文化值  +40%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_178" Language="en_US">
+      <Text>[ICON_CULTURE] 文化值  +40%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_179" Language="zh_Hans_CN">
+      <Text>[ICON_FAITH] 信仰值  +40%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_179" Language="en_US">
+      <Text>[ICON_FAITH] 信仰值  +40%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_180" Language="zh_Hans_CN">
+      <Text>保留本组原有规则。[NEWLINE]战斗力  +4[NEWLINE]战斗经验  +50%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_180" Language="en_US">
+      <Text>保留本组原有规则。[NEWLINE]战斗力  +4[NEWLINE]战斗经验  +50%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_181" Language="zh_Hans_CN">
+      <Text>同步以下项目。[NEWLINE]战斗力  +4[NEWLINE]战斗经验  +50%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_181" Language="en_US">
+      <Text>同步以下项目。[NEWLINE]战斗力  +4[NEWLINE]战斗经验  +50%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_182" Language="zh_Hans_CN">
+      <Text>战斗力  +4[NEWLINE]战斗经验  +50%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_182" Language="en_US">
+      <Text>战斗力  +4[NEWLINE]战斗经验  +50%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_183" Language="zh_Hans_CN">
+      <Text>战斗力  +4</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_183" Language="en_US">
+      <Text>战斗力  +4</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_184" Language="zh_Hans_CN">
+      <Text>战斗经验  +50%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_184" Language="en_US">
+      <Text>战斗经验  +50%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_185" Language="zh_Hans_CN">
+      <Text>保留本组原有规则。[NEWLINE][ICON_PRODUCTION] 生产力  +60%，每时代 +25%[NEWLINE][ICON_GOLD] 金币  +25%，每时代 +10%[NEWLINE][ICON_SCIENCE] 科技值  +60%，每时代 +25%[NEWLINE][ICON_CULTURE] 文化值  +60%，每时代 +25%[NEWLINE][ICON_FAITH] 信仰值  +10%，每时代 +10%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_185" Language="en_US">
+      <Text>保留本组原有规则。[NEWLINE][ICON_PRODUCTION] 生产力  +60%，每时代 +25%[NEWLINE][ICON_GOLD] 金币  +25%，每时代 +10%[NEWLINE][ICON_SCIENCE] 科技值  +60%，每时代 +25%[NEWLINE][ICON_CULTURE] 文化值  +60%，每时代 +25%[NEWLINE][ICON_FAITH] 信仰值  +10%，每时代 +10%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_186" Language="zh_Hans_CN">
+      <Text>同步以下项目。[NEWLINE][ICON_PRODUCTION] 生产力  +60%，每时代 +25%[NEWLINE][ICON_GOLD] 金币  +25%，每时代 +10%[NEWLINE][ICON_SCIENCE] 科技值  +60%，每时代 +25%[NEWLINE][ICON_CULTURE] 文化值  +60%，每时代 +25%[NEWLINE][ICON_FAITH] 信仰值  +10%，每时代 +10%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_186" Language="en_US">
+      <Text>同步以下项目。[NEWLINE][ICON_PRODUCTION] 生产力  +60%，每时代 +25%[NEWLINE][ICON_GOLD] 金币  +25%，每时代 +10%[NEWLINE][ICON_SCIENCE] 科技值  +60%，每时代 +25%[NEWLINE][ICON_CULTURE] 文化值  +60%，每时代 +25%[NEWLINE][ICON_FAITH] 信仰值  +10%，每时代 +10%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_187" Language="zh_Hans_CN">
+      <Text>[ICON_PRODUCTION] 生产力  +60%，每时代 +25%[NEWLINE][ICON_GOLD] 金币  +25%，每时代 +10%[NEWLINE][ICON_SCIENCE] 科技值  +60%，每时代 +25%[NEWLINE][ICON_CULTURE] 文化值  +60%，每时代 +25%[NEWLINE][ICON_FAITH] 信仰值  +10%，每时代 +10%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_187" Language="en_US">
+      <Text>[ICON_PRODUCTION] 生产力  +60%，每时代 +25%[NEWLINE][ICON_GOLD] 金币  +25%，每时代 +10%[NEWLINE][ICON_SCIENCE] 科技值  +60%，每时代 +25%[NEWLINE][ICON_CULTURE] 文化值  +60%，每时代 +25%[NEWLINE][ICON_FAITH] 信仰值  +10%，每时代 +10%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_188" Language="zh_Hans_CN">
+      <Text>[ICON_PRODUCTION] 生产力  +60%，每时代 +25%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_188" Language="en_US">
+      <Text>[ICON_PRODUCTION] 生产力  +60%，每时代 +25%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_189" Language="zh_Hans_CN">
+      <Text>[ICON_GOLD] 金币  +25%，每时代 +10%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_189" Language="en_US">
+      <Text>[ICON_GOLD] 金币  +25%，每时代 +10%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_190" Language="zh_Hans_CN">
+      <Text>[ICON_SCIENCE] 科技值  +60%，每时代 +25%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_190" Language="en_US">
+      <Text>[ICON_SCIENCE] 科技值  +60%，每时代 +25%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_191" Language="zh_Hans_CN">
+      <Text>[ICON_CULTURE] 文化值  +60%，每时代 +25%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_191" Language="en_US">
+      <Text>[ICON_CULTURE] 文化值  +60%，每时代 +25%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_192" Language="zh_Hans_CN">
+      <Text>[ICON_FAITH] 信仰值  +10%，每时代 +10%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_192" Language="en_US">
+      <Text>[ICON_FAITH] 信仰值  +10%，每时代 +10%</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_193" Language="zh_Hans_CN">
+      <Text>保留本组原有规则。[NEWLINE]清剿营地  免扣金币[NEWLINE]占领城市  免除戒严惩罚[NEWLINE]城市维护  免除额外费用</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_193" Language="en_US">
+      <Text>保留本组原有规则。[NEWLINE]清剿营地  免扣金币[NEWLINE]占领城市  免除戒严惩罚[NEWLINE]城市维护  免除额外费用</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_194" Language="zh_Hans_CN">
+      <Text>同步以下项目。[NEWLINE]清剿营地  免扣金币[NEWLINE]占领城市  免除戒严惩罚[NEWLINE]城市维护  免除额外费用</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_194" Language="en_US">
+      <Text>同步以下项目。[NEWLINE]清剿营地  免扣金币[NEWLINE]占领城市  免除戒严惩罚[NEWLINE]城市维护  免除额外费用</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_195" Language="zh_Hans_CN">
+      <Text>清剿营地  免扣金币[NEWLINE]占领城市  免除戒严惩罚[NEWLINE]城市维护  免除额外费用</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_195" Language="en_US">
+      <Text>清剿营地  免扣金币[NEWLINE]占领城市  免除戒严惩罚[NEWLINE]城市维护  免除额外费用</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_196" Language="zh_Hans_CN">
+      <Text>城市维护  免除额外费用</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_196" Language="en_US">
+      <Text>城市维护  免除额外费用</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_197" Language="zh_Hans_CN">
+      <Text>移除和而不同的玩家专属高难度城市维护费。正常维护费不受影响。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_197" Language="en_US">
+      <Text>移除和而不同的玩家专属高难度城市维护费。正常维护费不受影响。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_198" Language="zh_Hans_CN">
+      <Text>保留本组原有规则。[NEWLINE]每城住房  +2[NEWLINE]每城宜居度  +2[NEWLINE]区域与建筑  额外伟人点[NEWLINE]已发现的战略资源  +2[NEWLINE]开拓者与建造者提前下水[NEWLINE]巨作自动主题化</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_198" Language="en_US">
+      <Text>保留本组原有规则。[NEWLINE]每城住房  +2[NEWLINE]每城宜居度  +2[NEWLINE]区域与建筑  额外伟人点[NEWLINE]已发现的战略资源  +2[NEWLINE]开拓者与建造者提前下水[NEWLINE]巨作自动主题化</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_199" Language="zh_Hans_CN">
+      <Text>同步以下项目。[NEWLINE]每城住房  +2[NEWLINE]每城宜居度  +2[NEWLINE]区域与建筑  额外伟人点[NEWLINE]已发现的战略资源  +2[NEWLINE]开拓者与建造者提前下水[NEWLINE]巨作自动主题化</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_199" Language="en_US">
+      <Text>同步以下项目。[NEWLINE]每城住房  +2[NEWLINE]每城宜居度  +2[NEWLINE]区域与建筑  额外伟人点[NEWLINE]已发现的战略资源  +2[NEWLINE]开拓者与建造者提前下水[NEWLINE]巨作自动主题化</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_200" Language="zh_Hans_CN">
+      <Text>每城住房  +2[NEWLINE]每城宜居度  +2[NEWLINE]区域与建筑  额外伟人点[NEWLINE]已发现的战略资源  +2[NEWLINE]开拓者与建造者提前下水[NEWLINE]巨作自动主题化</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_200" Language="en_US">
+      <Text>每城住房  +2[NEWLINE]每城宜居度  +2[NEWLINE]区域与建筑  额外伟人点[NEWLINE]已发现的战略资源  +2[NEWLINE]开拓者与建造者提前下水[NEWLINE]巨作自动主题化</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_201" Language="zh_Hans_CN">
+      <Text>每城住房  +2</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_201" Language="en_US">
+      <Text>每城住房  +2</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_202" Language="zh_Hans_CN">
+      <Text>每城宜居度  +2</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_202" Language="en_US">
+      <Text>每城宜居度  +2</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_203" Language="zh_Hans_CN">
+      <Text>已发现的战略资源  +2</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_203" Language="en_US">
+      <Text>已发现的战略资源  +2</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_204" Language="zh_Hans_CN">
+      <Text>获得和而不同的神级 AI 战略资源补贴，仍需解锁相应资源。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_204" Language="en_US">
+      <Text>获得和而不同的神级 AI 战略资源补贴，仍需解锁相应资源。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_205" Language="zh_Hans_CN">
+      <Text>开拓者与建造者提前下水</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_205" Language="en_US">
+      <Text>开拓者与建造者提前下水</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_206" Language="zh_Hans_CN">
+      <Text>同步和而不同对开拓者与建造者的上船许可。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_206" Language="en_US">
+      <Text>同步和而不同对开拓者与建造者的上船许可。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_207" Language="zh_Hans_CN">
+      <Text>巨作自动主题化</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_207" Language="en_US">
+      <Text>巨作自动主题化</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_208" Language="zh_Hans_CN">
+      <Text>同步和而不同为神级 AI 提供的建筑与奇观主题化效果。</Text>
+    </Row>
+    <Row Tag="LOC_DSYNC_208" Language="en_US">
+      <Text>同步和而不同为神级 AI 提供的建筑与奇观主题化效果。</Text>
+    </Row>
+  </LocalizedText>
+</GameData>

@@ -1,0 +1,2 @@
+-- This context only supplies control templates. The parent setup screen owns
+-- the instances and their refresh cycle. No separate input handler is needed.
