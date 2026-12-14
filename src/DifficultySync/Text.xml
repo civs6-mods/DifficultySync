@@ -2,7 +2,7 @@
 <GameData>
   <LocalizedText>
     <Row Tag="LOC_DSYNC_SECTION_NAME" Language="zh_Hans_CN">
-      <Text>共享 AI 加成</Text>
+      <Text>玩家同步AI难度加成</Text>
     </Row>
     <Row Tag="LOC_DSYNC_000" Language="zh_Hans_CN">
       <Text>关闭</Text>
@@ -1262,7 +1262,7 @@
       <Text>Wie die KI auf Gottheit in HD erhältst du automatische Themenboni in passenden Gebäuden und Wundern.</Text>
     </Row>
     <Row Tag="LOC_DSYNC_SECTION_NAME" Language="en_US">
-      <Text>Share AI Bonuses</Text>
+      <Text>Match the AI’s Bonuses</Text>
     </Row>
     <Row Tag="LOC_DSYNC_000" Language="en_US">
       <Text>Off</Text>
@@ -6932,7 +6932,7 @@
       <Text>В подходящих зданиях и чудесах света автоматически действуют тематические бонусы ИИ на уровне «Божество» в HD.</Text>
     </Row>
     <Row Tag="LOC_DSYNC_SECTION_NAME" Language="zh_Hant_HK">
-      <Text>共享 AI 加成</Text>
+      <Text>玩家同步AI難度加成</Text>
     </Row>
     <Row Tag="LOC_DSYNC_000" Language="zh_Hant_HK">
       <Text>關閉</Text>

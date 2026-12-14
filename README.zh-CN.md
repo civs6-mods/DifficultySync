@@ -1,8 +1,8 @@
-# 共享 AI 加成 · DifficultySync
+# 玩家同步AI难度加成 · DifficultySync
 
 [![Steam 创意工坊当前订阅人数及公开评分](https://raw.githubusercontent.com/civs6-mods/.github/main/assets/workshop/DifficultySync.zh-CN.svg)](https://steamcommunity.com/sharedfiles/filedetails/?id=3855665314&l=schinese) [![最新版本](https://img.shields.io/github/v/release/civs6-mods/DifficultySync?include_prereleases&sort=date&label=%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC&color=2563a1)](https://github.com/civs6-mods/DifficultySync/releases) [![GitHub 下载量](https://img.shields.io/github/downloads-pre/civs6-mods/DifficultySync/total?label=GitHub%20%E4%B8%8B%E8%BD%BD%E9%87%8F&color=08765f)](https://github.com/civs6-mods/DifficultySync/releases)
 
-[English](README.md) · **简体中文** · [Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3855665314&l=schinese) · [下载 0.1.1 安装包](https://github.com/civs6-mods/DifficultySync/releases/download/v0.1.1-preview/DifficultySync-0.1.1.zip) · [问题反馈](https://github.com/civs6-mods/DifficultySync/issues)
+[English](README.md) · **简体中文** · [Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3855665314&l=schinese) · [下载 0.1.2 安装包](https://github.com/civs6-mods/DifficultySync/releases/download/v0.1.2-preview/DifficultySync-0.1.2.zip) · [问题反馈](https://github.com/civs6-mods/DifficultySync/issues)
 
 **在《文明 VI》创建游戏时，自选与 AI 共享的难度加成。** 想在神级多拿开拓者和建造者，又想保留 AI 的战斗优势？只勾这两项就行。AI 始终保留原有加成。
 
@@ -10,13 +10,13 @@
 - **自定义**，按组或逐项选择。可以只加生产力，也可以只加战斗经验，保留原有战斗力差距。
 - **全部同步**，获得本模组支持的所有适用加成，并免除对应的玩家专属惩罚。
 
-**0.1.1 · 单人预览版 · Windows Steam 版《风云变幻》**。适用于王子及以上难度的单人新局。支持游戏内全部 12 种语言，可搭配[《和而不同》](https://steamcommunity.com/sharedfiles/filedetails/?id=2465378070)。
+**0.1.2 · 单人预览版 · Windows Steam 版《风云变幻》**。适用于王子及以上难度的单人新局。支持游戏内全部 12 种语言，可搭配[《和而不同》](https://steamcommunity.com/sharedfiles/filedetails/?id=2465378070)。
 
 > 如果你喜欢自己决定和 AI 共享哪些加成，欢迎点一下右上角的 **⭐ Star** 支持这个开源项目。谢谢！
 
 ## 实机展示
 
-进入 **创建游戏 → 高级设置**，在右侧「选项」与「游戏模式」之间找到 **共享 AI 加成**。默认关闭，先选好难度，再设置同步方案。
+进入 **创建游戏 → 高级设置**，在右侧「选项」与「游戏模式」之间找到 **玩家同步AI难度加成**。默认关闭，先选好难度，再设置同步方案。
 
 ![创建游戏的自定义面板。开局单位勾选了开拓者和建造者，战斗加成勾选了战斗经验，战斗力未勾选。](workshop/gallery/02-create-game.png)
 
@@ -28,15 +28,15 @@
 2. 将「开局单位」设为 **逐项选择**，勾选 **开拓者** 和 **建造者**。
 3. 将「战斗加成」和其他组设为 **不同步**，保留原有的战斗和产出规则。
 
-[查看三步示意图](workshop/gallery/01-setup.jpeg) · [0.1.1 更新说明](https://github.com/civs6-mods/DifficultySync/releases/tag/v0.1.1-preview) · [历史版本](https://github.com/civs6-mods/DifficultySync/releases)
+[查看三步示意图](workshop/gallery/01-setup.jpeg) · [0.1.2 更新说明](https://github.com/civs6-mods/DifficultySync/releases/tag/v0.1.2-preview) · [历史版本](https://github.com/civs6-mods/DifficultySync/releases)
 
 ## 安装与使用
 
-**Steam 订阅**　打开[创意工坊页面](https://steamcommunity.com/sharedfiles/filedetails/?id=3855665314&l=schinese)，订阅并等待下载完成。进入「额外内容 → 模组」启用「共享 AI 加成」，新建单人游戏。
+**Steam 订阅**　打开[创意工坊页面](https://steamcommunity.com/sharedfiles/filedetails/?id=3855665314&l=schinese)，订阅并等待下载完成。进入「额外内容 → 模组」启用「玩家同步AI难度加成」，新建单人游戏。
 
 **手动安装**
 
-1. 退出游戏，下载 [DifficultySync-0.1.1.zip](https://github.com/civs6-mods/DifficultySync/releases/download/v0.1.1-preview/DifficultySync-0.1.1.zip)。
+1. 退出游戏，下载 [DifficultySync-0.1.2.zip](https://github.com/civs6-mods/DifficultySync/releases/download/v0.1.2-preview/DifficultySync-0.1.2.zip)。
 2. 解压后将 `DifficultySync` 文件夹放进 `Documents/My Games/Sid Meier's Civilization VI/Mods`。确认文件路径为 `Mods/DifficultySync/DifficultySync.modinfo`。
 3. 在「额外内容 → 模组」中启用，选择《风云变幻》规则和王子及以上难度，进入高级设置。
 
@@ -74,6 +74,8 @@
 | 其他开局模组 | 建议停用「玩家同步AI难度开局」等强制发放额外单位的模组，避免取消勾选后仍有奖励。 |
 | 其他规则 | 城邦、蛮族、文明特性和独立的「AI 双倍军事单位」模式保持原样。 |
 | 多人、热座与存档 | 多人和热座已禁用。请用单人新局选择加成，旧档迁移未经验证。 |
+
+**0.1.2 更名与封面更新**　模组和创建游戏分区改名为「玩家同步AI难度加成」，并更新工坊封面。原订阅继续有效，玩法和加成数值保持不变。
 
 **0.1.1 语言更新**覆盖模组信息、分组标题、选项和提示。支持简体中文、繁体中文、英语、日语、韩语、德语、法语、意大利语、西班牙语、巴西葡萄牙语、俄语和波兰语。工坊另有拉美西班牙语页面。
 

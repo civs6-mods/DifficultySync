@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parent
 MOD = ROOT / 'src' / 'DifficultySync'
 GUID = 'cb7a42be-bf5c-445b-85f6-b3f234625f0e'
 LEVELS = ('PRINCE', 'KING', 'EMPEROR', 'IMMORTAL', 'DEITY')
-VERSION = '0.1.1'
+VERSION = '0.1.2'
 LANGUAGES = {p.stem: json.loads(p.read_text(encoding='utf8'))
              for p in sorted((ROOT/'locales').glob('*.json'))}
 ZH = LANGUAGES['zh_Hans_CN']
@@ -193,7 +193,7 @@ def write_xml(root, file):
 
 def manifest():
     add = ET.SubElement
-    root = ET.Element('Mod', id=GUID, version='2')
+    root = ET.Element('Mod', id=GUID, version='3')
     props = add(root, 'Properties')
     for key, val in dict(Name='LOC_DSYNC_MOD_NAME', Authors='xuanda0201',
                          Description='LOC_DSYNC_MOD_DESCRIPTION',

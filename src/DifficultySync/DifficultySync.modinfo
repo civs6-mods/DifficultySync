@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<Mod id="cb7a42be-bf5c-445b-85f6-b3f234625f0e" version="2">
+<Mod id="cb7a42be-bf5c-445b-85f6-b3f234625f0e" version="3">
   <Properties>
     <Name>LOC_DSYNC_MOD_NAME</Name>
     <Authors>xuanda0201</Authors>
@@ -16,7 +16,7 @@
   <LocalizedText>
     <Text id="LOC_DSYNC_MOD_NAME">
       <de_DE>KI-Boni teilen</de_DE>
-      <en_US>Share AI Bonuses</en_US>
+      <en_US>Match the AI’s Bonuses</en_US>
       <es_ES>Bonificaciones de la IA</es_ES>
       <fr_FR>Partager les bonus de l’IA</fr_FR>
       <it_IT>Condividi i bonus dell’IA</it_IT>
@@ -25,8 +25,8 @@
       <pl_PL>Premie SI dla gracza</pl_PL>
       <pt_BR>Compartilhar bônus da IA</pt_BR>
       <ru_RU>Бонусы ИИ для игрока</ru_RU>
-      <zh_Hans_CN>共享 AI 加成</zh_Hans_CN>
-      <zh_Hant_HK>共享 AI 加成</zh_Hant_HK>
+      <zh_Hans_CN>玩家同步AI难度加成</zh_Hans_CN>
+      <zh_Hant_HK>玩家同步AI難度加成</zh_Hant_HK>
     </Text>
     <Text id="LOC_DSYNC_MOD_DESCRIPTION">
       <de_DE>Wähle die KI-Boni in den erweiterten Einstellungen. Für neue Einzelspielerpartien mit Gathering Storm ab Prinz.</de_DE>

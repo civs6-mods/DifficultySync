@@ -18,7 +18,10 @@ local function buildSection()
     section.context:BuildInstanceForControl("DSyncTitle", section, parent)
     local name = Locale.Lookup("LOC_DSYNC_SECTION_NAME")
     if not name or name == "" or name == "LOC_DSYNC_SECTION_NAME" then
-        name = Locale.GetCurrentLanguage() == "zh_Hans_CN" and "共享 AI 加成" or "DifficultySync"
+        local lang = Locale.GetCurrentLanguage()
+        name = lang == "zh_Hans_CN" and "玩家同步AI难度加成"
+            or lang == "zh_Hant_HK" and "玩家同步AI難度加成"
+            or "DifficultySync"
     end
     section.SectionName:SetText(name)
     section.Title:ReprocessAnchoring()

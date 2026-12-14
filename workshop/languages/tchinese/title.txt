@@ -1,1 +1,1 @@
-DifficultySync 共享 AI 加成
+DifficultySync 玩家同步AI難度加成
