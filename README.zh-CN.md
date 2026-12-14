@@ -1,5 +1,7 @@
 # 共享 AI 加成 · DifficultySync
 
+[![Steam 创意工坊当前订阅人数及公开评分](https://raw.githubusercontent.com/civs6-mods/.github/main/assets/workshop/DifficultySync.zh-CN.svg)](https://steamcommunity.com/sharedfiles/filedetails/?id=3855665314&l=schinese) [![最新版本](https://img.shields.io/github/v/release/civs6-mods/DifficultySync?include_prereleases&sort=date&label=%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC&color=2563a1)](https://github.com/civs6-mods/DifficultySync/releases) [![GitHub 下载量](https://img.shields.io/github/downloads-pre/civs6-mods/DifficultySync/total?label=GitHub%20%E4%B8%8B%E8%BD%BD%E9%87%8F&color=08765f)](https://github.com/civs6-mods/DifficultySync/releases)
+
 [English](README.md) · **简体中文** · [Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3855665314&l=schinese) · [下载 0.1.1 安装包](https://github.com/civs6-mods/DifficultySync/releases/download/v0.1.1-preview/DifficultySync-0.1.1.zip) · [问题反馈](https://github.com/civs6-mods/DifficultySync/issues)
 
 **在《文明 VI》创建游戏时，自选与 AI 共享的难度加成。** 想在神级多拿开拓者和建造者，又想保留 AI 的战斗优势？只勾这两项就行。AI 始终保留原有加成。

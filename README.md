@@ -1,5 +1,7 @@
 # DifficultySync · Share AI Bonuses
 
+[![Current Steam Workshop subscribers and public rating](https://raw.githubusercontent.com/civs6-mods/.github/main/assets/workshop/DifficultySync.en.svg)](https://steamcommunity.com/sharedfiles/filedetails/?id=3855665314&l=english) [![Latest release](https://img.shields.io/github/v/release/civs6-mods/DifficultySync?include_prereleases&sort=date&label=Latest%20release&color=2563a1)](https://github.com/civs6-mods/DifficultySync/releases) [![GitHub downloads](https://img.shields.io/github/downloads-pre/civs6-mods/DifficultySync/total?label=GitHub%20downloads&color=08765f)](https://github.com/civs6-mods/DifficultySync/releases)
+
 **English** · [简体中文](README.zh-CN.md) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3855665314&l=english) · [Download 0.1.1](https://github.com/civs6-mods/DifficultySync/releases/download/v0.1.1-preview/DifficultySync-0.1.1.zip) · [Issues](https://github.com/civs6-mods/DifficultySync/issues)
 
 **Choose which AI difficulty bonuses your civilization gets in Civilization VI.** Want the extra Settlers and Builders on Deity while keeping the AI’s combat advantage? Check just those two boxes. The AI keeps all its bonuses.
